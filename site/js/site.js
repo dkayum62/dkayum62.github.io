@@ -14,6 +14,7 @@
   var CONTACT_CONFIG = {
     formEndpoint: "",
     contactEmail: "dkayum@users.noreply.github.com",
+    linkedinUrl: "https://www.linkedin.com/in/donald-kayum-3bb85a83/",
     githubInquiryUrl: "https://github.com/dkayum62/agency-mbs/issues/new?template=02_prism_and_desk_licensing.yml",
     githubProfileUrl: "https://github.com/dkayum62",
     agencyMbsPortalUrl: "https://dkayum62.github.io/agency-mbs/"
@@ -418,7 +419,8 @@
       "Choose your preferred private delivery channel below (no GitHub account required for email):" +
       '<div class="btn-row" style="margin-top:0.75rem;">' +
         '<button type="button" class="btn btn-navy btn-sm" id="js-copy-brief">Copy Inquiry Brief</button>' +
-        '<a class="btn btn-gold btn-sm" href="' + mailtoHref + '">Open in Email Client</a>' +
+        '<a class="btn btn-gold btn-sm" href="' + CONTACT_CONFIG.linkedinUrl + '" target="_blank" rel="noopener">Message on LinkedIn</a>' +
+        '<a class="btn btn-outline-dark btn-sm" href="' + mailtoHref + '">Open in Email Client</a>' +
         '<a class="btn btn-outline-dark btn-sm" href="' + CONTACT_CONFIG.githubInquiryUrl + '" target="_blank" rel="noopener">Submit via GitHub Intake</a>' +
       "</div>";
     contactStatus.removeAttribute("hidden");
