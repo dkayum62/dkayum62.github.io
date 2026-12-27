@@ -143,11 +143,18 @@ def main() -> int:
         except ET.ParseError as exc:
             errors.append(f"Invalid XML in site/sitemap.xml: {exc}")
 
-    for html_p in SITE_DIR.glob("*.html"):
+    for html_p in SITE_DIR.rglob("*.html"):
         txt = html_p.read_text(encoding="utf-8")
-        for ref in re.findall(r'(?:src|href)=["\']((?:assets|css|js|papers)/[^"\'#?]+)["\']', txt):
-            if not (SITE_DIR / ref).exists():
-                errors.append(f"Broken local reference `{ref}` in site/{html_p.name}")
+        ld_blocks = re.findall(r'<script\s+type="application/ld\+json">(.*?)</script>', txt, re.DOTALL | re.IGNORECASE)
+        for i, block in enumerate(ld_blocks, start=1):
+            try:
+                json.loads(block)
+            except json.JSONDecodeError as exc:
+                errors.append(f"Invalid JSON-LD block #{i} in {html_p.relative_to(REPO_ROOT)}: {exc}")
+        for ref in re.findall(r'(?:src|href)=["\']((?:\.\./)?(?:assets|css|js|papers)/[^"\'#?]+)["\']', txt):
+            resolved = (html_p.parent / ref).resolve()
+            if not resolved.exists():
+                errors.append(f"Broken local reference `{ref}` in {html_p.relative_to(REPO_ROOT)}")
 
     # 4. Scan all text files across the repository for BOMs and forbidden tokens
     all_files = [

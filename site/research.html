@@ -7,7 +7,28 @@
   <link rel="icon" type="image/png" href="assets/axiomprism_favicon_64.png" />
   <title>Research Papers &amp; Working Papers — Axiom Quantitative Research</title>
   <meta name="description" content="Open-access quantitative finance working papers on Agency MBS prepayment smoothness, FRTB MAR32 P&amp;L Attribution, Pure Normal SABR PDEs, MSR liquidity traps, and energy volatility surfaces by Donald A Kayum, MA(Oxon) ACA." />
+  <meta property="og:title" content="Axiom Quantitative Research — Working Papers &amp; Technical Notes" />
+  <meta property="og:description" content="Download open-access quantitative finance working papers on Agency MBS smoothness, FRTB MAR32 PLA, Pure Normal SABR PDEs, MSR liquidity traps, and energy VaR." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://dkayum62.github.io/research.html" />
+  <meta property="og:image" content="https://dkayum62.github.io/assets/showcase_v200_platform_benchmarks.png" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="stylesheet" href="css/site.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Axiom Quantitative Research — Working Papers",
+    "url": "https://dkayum62.github.io/research.html",
+    "mainEntity": {
+      "@type": "ScholarlyArticle",
+      "headline": "Smoothness Matters More Than Fit: Why Unconstrained Tree Models Corrupt Agency MBS Convexity and Fail FRTB MAR32 P&L Attribution",
+      "author": { "@type": "Person", "name": "Donald A Kayum", "honorificSuffix": "MA(Oxon) ACA" },
+      "datePublished": "2026-11-28",
+      "url": "https://dkayum62.github.io/papers/smoothness-frtb-mar32.html"
+    }
+  }
+  </script>
 </head>
 <body>
 
@@ -51,7 +72,39 @@
       </div>
 
       <div id="research-catalog" aria-live="polite">
-        <div class="card"><p>Loading research papers&hellip;</p></div>
+        <!-- Pre-rendered static HTML ensures Wave-1 Googlebot, Bingbot & Google Scholar indexing without requiring JS -->
+        <article class="paper-card published" id="kayum-2026-smoothness-frtb-mar32">
+          <div class="paper-meta">
+            <span class="tag live">Full PDF Available</span>
+            <span class="tag">Agency MBS &amp; FRTB</span>
+            <span>November 2026 &middot; 16 pp. &middot; JEL: <code>G12, G13, G21, C58</code></span>
+          </div>
+          <h3 class="paper-title"><a href="papers/smoothness-frtb-mar32.html">Smoothness Matters More Than Fit: Why Unconstrained Tree Models Corrupt Agency MBS Convexity and Fail FRTB MAR32 P&amp;L Attribution</a></h3>
+          <div class="paper-authors">Donald A Kayum, MA(Oxon) ACA &middot; <em>Working Paper (SSRN / Journal of Fixed Income Submission Track)</em></div>
+          <p>Proves analytically and demonstrates empirically that second-derivative smoothness (C&sup2;) and global directional monotonicity matter strictly more than raw CPR RMSE for Agency MBS Option-Adjusted Convexity (OAC RMSE 150.51 &rarr; 0.98) and Basel FRTB MAR32 Profit &amp; Loss Attribution (GREEN zone: Spearman 0.9847, D<sub>KS</sub> 0.048).</p>
+          <div class="btn-row">
+            <a class="btn btn-gold btn-sm" href="papers/Kayum_2026_Agency_MBS_Smoothness_and_FRTB_MAR32.pdf" download>Download PDF</a>
+            <a class="btn btn-outline-dark btn-sm" href="papers/smoothness-frtb-mar32.html">Dedicated Paper &amp; Citation Page &rarr;</a>
+          </div>
+        </article>
+        <article class="paper-card forthcoming" id="kayum-2027-sabr-pde-rfr-caplets">
+          <div class="paper-meta"><span class="tag forthcoming">Forthcoming &middot; Q1 2027</span><span class="tag">Interest Rate Derivatives</span></div>
+          <h3 class="paper-title">Conservative 1D Fokker-Planck Calibration of Pure Normal SABR (beta = 0) and Global Regularized RFR Caplet Stripping</h3>
+          <div class="paper-authors">Donald A Kayum, MA(Oxon) ACA</div>
+          <p>Develops a strictly butterfly-arbitrage-free 1D conservative Fokker-Planck PDE solver for Pure Normal SABR (beta = 0) across 91/91 USD SOFR swaption smiles (0.35 bp RMSE) coupled with global regularized RFR caplet stripping (1.03 bp ATM RMSE).</p>
+        </article>
+        <article class="paper-card forthcoming" id="kayum-2027-msr-cash-vm-trap">
+          <div class="paper-meta"><span class="tag forthcoming">Forthcoming &middot; Q1 2027</span><span class="tag">MSR &amp; Liquidity Risk</span></div>
+          <h3 class="paper-title">The Non-Linear T+1 Cash Variation Margin Trap in Single-Family MSR Hedging: Option Frontiers, Basel III CET1 Cliffs, and GNMA RBCR</h3>
+          <div class="paper-authors">Donald A Kayum, MA(Oxon) ACA</div>
+          <p>Quantifies why linear swap/TBA hedges trigger acute T+1 cash variation-margin drains during sell-offs while MSR gains remain illiquid non-cash markups, deriving capital-aware option carry frontiers with strictly $0 selloff Cash VM.</p>
+        </article>
+        <article class="paper-card forthcoming" id="kayum-2027-energy-sabr-var">
+          <div class="paper-meta"><span class="tag forthcoming">Forthcoming &middot; Q2 2027</span><span class="tag">Energy &amp; Commodities</span></div>
+          <h3 class="paper-title">Sculpted Monthly Energy Portfolios Under SABR Delta-Grid Volatility Surfaces and 260-Day Full-Revaluation Historical VaR</h3>
+          <div class="paper-authors">Donald A Kayum, MA(Oxon) ACA</div>
+          <p>Examines cross-commodity valuation, sculpted monthly scheduling, and 260-day full-revaluation Historical VaR / CVaR across 18 crude, natural gas, basis-hub, and Mont Belvieu NGL instruments under ASC 820 governance.</p>
+        </article>
       </div>
 
       <div class="card gold" style="margin-top:2rem;">

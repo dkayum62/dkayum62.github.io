@@ -164,6 +164,9 @@
       actionButtons +=
         '<button type="button" class="btn btn-navy btn-sm js-open-pdf" data-title="' + escHtml(paper.title) + '" data-pdf="' + escHtml(paper.pdf) + '">Read PDF Inline</button>' +
         '<a class="btn btn-gold btn-sm" href="' + escHtml(paper.pdf) + '" download>Download PDF</a>';
+      if (paper.pageUrl) {
+        actionButtons += '<a class="btn btn-outline-dark btn-sm" href="' + escHtml(paper.pageUrl) + '">Permanent Page</a>';
+      }
     } else {
       var reqUrl = "advisory.html?track=Research%20%2F%20Preprint%20Request&subject=" + encodeURIComponent("Preprint Request: " + paper.title) + "#contact";
       actionButtons += '<a class="btn btn-gold btn-sm" href="' + reqUrl + '">Request Preprint Notification</a>';

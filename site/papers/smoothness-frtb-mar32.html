@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="google-site-verification" content="Ulg_53328xIgM_qkWx0XlYUZbjeCT2Fq5sZkoaSURrQ" />
+  <link rel="canonical" href="https://dkayum62.github.io/papers/smoothness-frtb-mar32.html" />
+  <link rel="icon" type="image/png" href="../assets/axiomprism_favicon_64.png" />
+  <title>Smoothness Matters More Than Fit: Agency MBS Convexity &amp; FRTB MAR32 — Donald A Kayum</title>
+  <meta name="description" content="Working paper by Donald A Kayum, MA(Oxon) ACA proving analytically and empirically that C2 smoothness and monotonicity matter strictly more than CPR RMSE for Agency MBS Option-Adjusted Convexity and Basel FRTB MAR32 P&amp;L Attribution." />
+
+  <!-- Google Scholar / Highwire Press Indexing Metadata -->
+  <meta name="citation_title" content="Smoothness Matters More Than Fit: Why Unconstrained Tree Models Corrupt Agency MBS Convexity and Fail FRTB MAR32 P&amp;L Attribution" />
+  <meta name="citation_author" content="Kayum, Donald A" />
+  <meta name="citation_publication_date" content="2026/11/28" />
+  <meta name="citation_online_date" content="2026/12/27" />
+  <meta name="citation_technical_report_institution" content="Axiom Quantitative Research, London" />
+  <meta name="citation_language" content="en" />
+  <meta name="citation_pdf_url" content="https://dkayum62.github.io/papers/Kayum_2026_Agency_MBS_Smoothness_and_FRTB_MAR32.pdf" />
+  <meta name="citation_abstract_html_url" content="https://dkayum62.github.io/papers/smoothness-frtb-mar32.html" />
+  <meta name="citation_keywords" content="Agency MBS; Prepayment Modeling; Option-Adjusted Convexity; FRTB MAR32 PLA; Isotonic Projection; Dykstra Algorithm; Model Risk Management" />
+
+  <!-- OpenGraph & Twitter Cards -->
+  <meta property="og:title" content="Smoothness Matters More Than Fit: Agency MBS Convexity &amp; FRTB MAR32 P&amp;L Attribution" />
+  <meta property="og:description" content="Proves C2 smoothness and monotonicity matter strictly more than CPR RMSE for MBS OAC (RMSE 150.51 -> 0.98) and Basel FRTB MAR32 GREEN-zone PLA compliance." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://dkayum62.github.io/papers/smoothness-frtb-mar32.html" />
+  <meta property="og:image" content="https://dkayum62.github.io/assets/showcase_v200_platform_benchmarks.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="stylesheet" href="../css/site.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "Smoothness Matters More Than Fit: Why Unconstrained Tree Models Corrupt Agency MBS Convexity and Fail FRTB MAR32 P&L Attribution",
+    "author": {
+      "@type": "Person",
+      "name": "Donald A Kayum",
+      "honorificSuffix": "MA(Oxon) ACA"
+    },
+    "datePublished": "2026-11-28",
+    "inLanguage": "en",
+    "keywords": ["Agency MBS", "Prepayment Modeling", "Option-Adjusted Convexity", "FRTB MAR32 PLA", "Isotonic Projection", "Dykstra Algorithm", "Model Risk Management"],
+    "url": "https://dkayum62.github.io/papers/smoothness-frtb-mar32.html",
+    "encoding": {
+      "@type": "MediaObject",
+      "encodingFormat": "application/pdf",
+      "contentUrl": "https://dkayum62.github.io/papers/Kayum_2026_Agency_MBS_Smoothness_and_FRTB_MAR32.pdf"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Axiom Quantitative Research"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <nav class="site-nav" aria-label="Main Navigation">
+    <div class="nav-inner">
+      <a class="nav-brand" href="../index.html">
+        <img src="../assets/axiomprism_favicon_64.png" alt="Axiom emblem" />
+        <span>Axiom Quantitative</span>
+        <span class="nav-brand-sub">Suite &amp; Research</span>
+      </a>
+      <div class="nav-menu">
+        <a href="../index.html">Overview</a>
+        <a href="../platforms.html">Platforms</a>
+        <a href="../research.html" class="active">Research Papers</a>
+        <a href="../advisory.html">Books &amp; Advisory</a>
+        <a href="../advisory.html#contact" class="nav-btn">Request Briefing</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero compact">
+    <div class="container">
+      <div class="eyebrow">Axiom Quantitative Research &middot; Working Paper &middot; November 2026</div>
+      <h1>Smoothness Matters More Than Fit: Why Unconstrained Tree Models Corrupt Agency MBS Convexity and Fail FRTB MAR32 P&amp;L Attribution</h1>
+      <p class="hero-lead">
+        <strong>Donald A Kayum, MA(Oxon) ACA</strong> &middot; 16 Pages &middot; JEL: <code>G12</code>, <code>G13</code>, <code>G21</code>, <code>C58</code>
+      </p>
+      <div class="btn-row">
+        <a class="btn btn-gold" href="Kayum_2026_Agency_MBS_Smoothness_and_FRTB_MAR32.pdf" download>Download Full PDF (16 pp.)</a>
+        <a class="btn btn-outline-light" href="Kayum_2026_Agency_MBS_Smoothness_and_FRTB_MAR32.pdf" target="_blank" rel="noopener">Open PDF in Browser</a>
+        <a class="btn btn-outline-light" href="../research.html">&larr; All Research Papers</a>
+      </div>
+    </div>
+  </header>
+
+  <section>
+    <div class="container">
+      <div class="paper-highlights" style="margin-top:0;">
+        <div class="paper-hl-item">5 bps OAC RMSE: 150.51 (Tree) &rarr; 0.98 (Smooth Monotone)</div>
+        <div class="paper-hl-item">FRTB MAR32 PLA: GREEN Zone (&rho;<sub>S</sub> = 0.9847, D<sub>KS</sub> = 0.048)</div>
+        <div class="paper-hl-item">C&sup1; PCHIP fails MAR32 (RED, D<sub>KS</sub> = 0.164) despite lowest CPR RMSE</div>
+        <div class="paper-hl-item">2D Dykstra Cone Projection: 43.4% &rarr; 0.0% Monotonicity Reversals</div>
+      </div>
+
+      <article class="card" style="margin-top:1.4rem;">
+        <h2>Abstract</h2>
+        <p>
+          Machine-learning studies of U.S. Agency Mortgage-Backed Securities (MBS) routinely rank prepayment estimators by out-of-sample speed accuracy (CPR RMSE). On a live trading desk or bank ALM book, however, a prepayment model is differentiated twice with respect to interest rates to compute Option-Adjusted Duration (OAD), Option-Adjusted Convexity (OAC), and Taylor-expanded Risk-Theoretical P&amp;L (RTPL). We prove analytically and demonstrate empirically that second-derivative smoothness (<em>C</em>&sup2;) and global directional monotonicity matter strictly more than raw speed fit.
+        </p>
+        <p>
+          Unconstrained regression trees and bagged tree ensembles yield zero interior derivatives punctuated by Dirac-delta jumps at split boundaries, inflating 5 bps finite-difference OAC RMSE to 150.51 (single tree) and 110.20 (25-tree forest) versus 0.98 for a smooth monotone model. Crucially, under a 250-day Basel FRTB MAR32 Profit &amp; Loss Attribution (PLA) test, even a <em>C</em>&sup1;-monotone piecewise cubic (PCHIP) model fails (RED zone, D<sub>KS</sub> = 0.164) despite achieving the lowest CPR RMSE (0.668%), whereas Gaussian-convolved isotonic projection (PAVA + <em>C</em><sup>&infin;</sup> kernel) preserves monotonicity globally and passes MAR32 in the GREEN zone across both baseline (&rho;<sub>S</sub> = 0.9847, D<sub>KS</sub> = 0.048) and stressed volatility regimes (&rho;<sub>S</sub> = 0.9742, D<sub>KS</sub> = 0.088). Alternating 2D Dykstra (1983) cone projection further eliminates 100% of monotonicity reversals (43.4% down to 0.0%) while reducing true-surface error by 60.3%.
+        </p>
+
+        <div class="paper-figures-grid">
+          <figure>
+            <img src="../assets/paper_fig1_scurve_and_greeks.svg" alt="Figure 1: Step-function tree leaves vs. smooth monotone S-curves and resulting finite-difference OAD and OAC stability" />
+            <figcaption><strong>Figure 1:</strong> Step-function tree leaves vs. smooth monotone S-curves and resulting finite-difference OAD and OAC stability.</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/paper_fig2_mar32_pla.svg" alt="Figure 2: 250-day Basel FRTB MAR32 Profit and Loss Attribution Spearman and Kolmogorov-Smirnov zones across estimators" />
+            <figcaption><strong>Figure 2:</strong> 250-day Basel FRTB MAR32 Profit &amp; Loss Attribution (Spearman &amp; Kolmogorov-Smirnov zones) across estimators.</figcaption>
+          </figure>
+        </div>
+
+        <h3 style="margin-top:1.5rem;">Citation (BibTeX &amp; APA)</h3>
+        <pre class="cite-box">@unpublished{kayum2026smoothness,
+  author = {Kayum, Donald A},
+  title  = {Smoothness Matters More Than Fit: Why Unconstrained Tree Models Corrupt Agency MBS Convexity and Fail FRTB MAR32 P\&amp;L Attribution},
+  year   = {2026},
+  month  = {November},
+  url    = {https://dkayum62.github.io/papers/smoothness-frtb-mar32.html},
+  note   = {Working Paper, Axiom Quantitative Research, London}
+}</pre>
+        <p style="font-size:0.9rem;color:var(--ink-muted);">
+          <strong>APA:</strong> Kayum, D. A. (2026, November). <em>Smoothness matters more than fit: Why unconstrained tree models corrupt Agency MBS convexity and fail FRTB MAR32 P&amp;L attribution</em> [Working paper]. Axiom Quantitative Research, London. https://dkayum62.github.io/papers/smoothness-frtb-mar32.html
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><strong>&copy; 2026 Donald A Kayum, MA(Oxon) ACA</strong> &middot; Axiom Quantitative Research &middot; London</div>
+      <div class="footer-links">
+        <a href="../index.html">Overview</a>
+        <a href="../platforms.html">Platforms</a>
+        <a href="../research.html">Research Library</a>
+        <a href="../advisory.html#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

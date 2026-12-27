@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://dkayum62.github.io/sitemap.xml
+Sitemap: https://dkayum62.github.io/agency-mbs/sitemap.xml
