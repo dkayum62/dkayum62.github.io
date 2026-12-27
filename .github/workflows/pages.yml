@@ -1,4 +1,4 @@
-name: Axiom Website Hygiene Guardrail & Pages Deployment
+name: Website Hygiene Guardrail & Pages Deployment
 
 on:
   push:

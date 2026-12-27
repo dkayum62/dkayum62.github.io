@@ -35,8 +35,8 @@
           "caption": "Figure 2: 250-day Basel FRTB MAR32 Profit & Loss Attribution (Spearman & Kolmogorov-Smirnov zones) across estimators."
         }
       ],
-      "bibtex": "@unpublished{kayum2026smoothness,\n  author = {Kayum, Donald A},\n  title  = {Smoothness Matters More Than Fit: Why Unconstrained Tree Models Corrupt Agency MBS Convexity and Fail FRTB MAR32 P\\&L Attribution},\n  year   = {2026},\n  month  = {November},\n  note   = {Working Paper, Axiom Quantitative Research, London}\n}",
-      "apa": "Kayum, D. A. (2026, November). Smoothness matters more than fit: Why unconstrained tree models corrupt Agency MBS convexity and fail FRTB MAR32 P&L attribution [Working paper]. Axiom Quantitative Research, London."
+      "bibtex": "@unpublished{kayum2026smoothness,\n  author = {Kayum, Donald A},\n  title  = {Smoothness Matters More Than Fit: Why Unconstrained Tree Models Corrupt Agency MBS Convexity and Fail FRTB MAR32 P\\&L Attribution},\n  year   = {2026},\n  month  = {November},\n  note   = {Working Paper, Independent Quantitative Research, London}\n}",
+      "apa": "Kayum, D. A. (2026, November). Smoothness matters more than fit: Why unconstrained tree models corrupt Agency MBS convexity and fail FRTB MAR32 P&L attribution [Working paper]. Independent Quantitative Research, London."
     },
     {
       "id": "kayum-2027-sabr-pde-rfr-caplets",
@@ -47,7 +47,7 @@
       "pages": null,
       "title": "Conservative 1D Fokker-Planck Calibration of Pure Normal SABR (beta = 0) and Global Regularized RFR Caplet Stripping",
       "authors": "Donald A Kayum, MA(Oxon) ACA",
-      "venue": "Axiom Quantitative Research Working Paper Series",
+      "venue": "Independent Quantitative Working Paper Series",
       "jel": ["G12", "G13", "C63"],
       "tags": ["Pure Normal SABR", "Fokker-Planck PDE", "SOFR Caplets", "SABR-BGM3F", "Butterfly Arbitrage"],
       "pdf": null,
@@ -61,8 +61,8 @@
         "260-Day Full-Revaluation VaR, FRTB ES & Fed CCAR Stress"
       ],
       "figures": [],
-      "bibtex": "@unpublished{kayum2027sabr_rfr,\n  author = {Kayum, Donald A},\n  title  = {Conservative 1D Fokker-Planck Calibration of Pure Normal SABR ($\\beta = 0$) and Global Regularized RFR Caplet Stripping},\n  year   = {2027},\n  note   = {Forthcoming Working Paper, Axiom Quantitative Research, London}\n}",
-      "apa": "Kayum, D. A. (2027). Conservative 1D Fokker-Planck calibration of pure normal SABR (beta = 0) and global regularized RFR caplet stripping [Forthcoming working paper]. Axiom Quantitative Research, London."
+      "bibtex": "@unpublished{kayum2027sabr_rfr,\n  author = {Kayum, Donald A},\n  title  = {Conservative 1D Fokker-Planck Calibration of Pure Normal SABR ($\\beta = 0$) and Global Regularized RFR Caplet Stripping},\n  year   = {2027},\n  note   = {Forthcoming Working Paper, Independent Quantitative Research, London}\n}",
+      "apa": "Kayum, D. A. (2027). Conservative 1D Fokker-Planck calibration of pure normal SABR (beta = 0) and global regularized RFR caplet stripping [Forthcoming working paper]. Independent Quantitative Research, London."
     },
     {
       "id": "kayum-2027-msr-cash-vm-trap",
@@ -73,7 +73,7 @@
       "pages": null,
       "title": "The Non-Linear T+1 Cash Variation Margin Trap in Single-Family MSR Hedging: Option Frontiers, Basel III CET1 Cliffs, and GNMA RBCR",
       "authors": "Donald A Kayum, MA(Oxon) ACA",
-      "venue": "Axiom Quantitative Research Working Paper Series",
+      "venue": "Independent Quantitative Working Paper Series",
       "jel": ["G21", "G28", "G32"],
       "tags": ["MSR Hedging", "Variation Margin", "Basel III CET1", "GNMA APM 22-09", "Recapture Mismatch"],
       "pdf": null,
@@ -87,8 +87,8 @@
         "GAAP (0%) vs. Economic Retention (35%) Hedge-Mismatch Bridge"
       ],
       "figures": [],
-      "bibtex": "@unpublished{kayum2027msr_vm,\n  author = {Kayum, Donald A},\n  title  = {The Non-Linear T+1 Cash Variation Margin Trap in Single-Family MSR Hedging: Option Frontiers, Basel III CET1 Cliffs, and GNMA RBCR},\n  year   = {2027},\n  note   = {Forthcoming Working Paper, Axiom Quantitative Research, London}\n}",
-      "apa": "Kayum, D. A. (2027). The non-linear T+1 cash variation margin trap in single-family MSR hedging: Option frontiers, Basel III CET1 cliffs, and GNMA RBCR [Forthcoming working paper]. Axiom Quantitative Research, London."
+      "bibtex": "@unpublished{kayum2027msr_vm,\n  author = {Kayum, Donald A},\n  title  = {The Non-Linear T+1 Cash Variation Margin Trap in Single-Family MSR Hedging: Option Frontiers, Basel III CET1 Cliffs, and GNMA RBCR},\n  year   = {2027},\n  note   = {Forthcoming Working Paper, Independent Quantitative Research, London}\n}",
+      "apa": "Kayum, D. A. (2027). The non-linear T+1 cash variation margin trap in single-family MSR hedging: Option frontiers, Basel III CET1 cliffs, and GNMA RBCR [Forthcoming working paper]. Independent Quantitative Research, London."
     },
     {
       "id": "kayum-2027-energy-sabr-var",
@@ -99,7 +99,7 @@
       "pages": null,
       "title": "Sculpted Monthly Energy Portfolios Under SABR Delta-Grid Volatility Surfaces and 260-Day Full-Revaluation Historical VaR",
       "authors": "Donald A Kayum, MA(Oxon) ACA",
-      "venue": "Axiom Quantitative Research Working Paper Series",
+      "venue": "Independent Quantitative Working Paper Series",
       "jel": ["G13", "Q41", "C63"],
       "tags": ["Energy Derivatives", "SABR Volatility Surface", "WTI / Natural Gas / NGLs", "Historical VaR", "ASC 820"],
       "pdf": null,
@@ -113,8 +113,8 @@
         "Audit-Grade ASC 820 Fair-Value & Non-Core Index Governance"
       ],
       "figures": [],
-      "bibtex": "@unpublished{kayum2027energy_sabr,\n  author = {Kayum, Donald A},\n  title  = {Sculpted Monthly Energy Portfolios Under SABR Delta-Grid Volatility Surfaces and 260-Day Full-Revaluation Historical VaR},\n  year   = {2027},\n  note   = {Forthcoming Working Paper, Axiom Quantitative Research, London}\n}",
-      "apa": "Kayum, D. A. (2027). Sculpted monthly energy portfolios under SABR delta-grid volatility surfaces and 260-day full-revaluation historical VaR [Forthcoming working paper]. Axiom Quantitative Research, London."
+      "bibtex": "@unpublished{kayum2027energy_sabr,\n  author = {Kayum, Donald A},\n  title  = {Sculpted Monthly Energy Portfolios Under SABR Delta-Grid Volatility Surfaces and 260-Day Full-Revaluation Historical VaR},\n  year   = {2027},\n  note   = {Forthcoming Working Paper, Independent Quantitative Research, London}\n}",
+      "apa": "Kayum, D. A. (2027). Sculpted monthly energy portfolios under SABR delta-grid volatility surfaces and 260-day full-revaluation historical VaR [Forthcoming working paper]. Independent Quantitative Research, London."
     }
   ]
 }

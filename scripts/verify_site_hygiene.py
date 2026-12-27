@@ -1,5 +1,5 @@
-"""Automated IP, client-confidentiality, PDF-allowlist, JSON-LD, XML, and asset
-hygiene guardrail for the Axiom Quantitative Infrastructure & Research website.
+"""Automated IP, trademark, client-confidentiality, PDF-allowlist, JSON-LD, XML, and asset
+hygiene guardrail for the Donald A Kayum — Quantitative Infrastructure & Research website.
 """
 
 from __future__ import annotations
@@ -22,8 +22,10 @@ FORBIDDEN_SITE_EXTS = {
 
 BINARY_SKIP_EXTS = {".png", ".jpg", ".jpeg", ".svg", ".ico", ".pdf", ".woff2"}
 
-# Strictly block client names, internal vendor filenames, proprietary module names, and local paths
+# Strictly block trademark conflicts, client names, internal vendor filenames, proprietary module names, and local paths
 FORBIDDEN_PATTERNS = [
+    r"\bAxiom\s+Quantitative\b",
+    r"\baxiomquant\b",
     r"\bTexas\s+Capital\b",
     r"\bTCB\b",
     r"\bVichara\b",

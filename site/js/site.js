@@ -1,5 +1,5 @@
 /* ==========================================================================
-   AXIOM QUANTITATIVE INFRASTRUCTURE & RESEARCH — INTERACTIVE LAYER
+   DONALD A KAYUM — QUANTITATIVE INFRASTRUCTURE & RESEARCH (INTERACTIVE JS)
    Zero external runtime dependencies · Works identically locally & on Pages
    ========================================================================== */
 
@@ -379,7 +379,7 @@
         message: fd.get("message") || ""
       };
       var briefText =
-        "Axiom Quantitative Suite — Institutional Inquiry\n" +
+        "Donald A Kayum — Institutional Inquiry\n" +
         "-------------------------------------------------\n" +
         "Name & Title: " + payload.name + "\n" +
         "Organization: " + payload.organization + "\n" +
@@ -412,7 +412,7 @@
     if (!contactStatus) return;
     var mailtoHref =
       "mailto:" + encodeURIComponent(CONTACT_CONFIG.contactEmail) +
-      "?subject=" + encodeURIComponent("[Axiom Inquiry] " + payload.track + " — " + payload.organization) +
+      "?subject=" + encodeURIComponent("[Institutional Inquiry] " + payload.track + " — " + payload.organization) +
       "&body=" + encodeURIComponent(briefText);
     contactStatus.innerHTML =
       "<strong>Structured Inquiry Brief Ready</strong><br/>" +

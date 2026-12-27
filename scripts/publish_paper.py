@@ -1,4 +1,4 @@
-"""One-command helper to publish a new PDF research paper into the Axiom website.
+"""One-command helper to publish a new PDF research paper to dkayum62.github.io.
 
 Example:
     python scripts/publish_paper.py ^
@@ -40,7 +40,7 @@ def main() -> int:
     parser.add_argument("--category", required=True, help="Category (e.g. Agency MBS & FRTB, Interest Rate Derivatives, MSR & Liquidity Risk, Energy & Commodities)")
     parser.add_argument("--date", required=True, help="Publication date label (e.g. January 2027)")
     parser.add_argument("--authors", default="Donald A Kayum, MA(Oxon) ACA", help="Author line")
-    parser.add_argument("--venue", default="Axiom Quantitative Research Working Paper Series", help="Venue / series label")
+    parser.add_argument("--venue", default="Independent Quantitative Working Paper Series", help="Venue / series label")
     parser.add_argument("--pages", type=int, default=None, help="Page count")
     parser.add_argument("--jel", default="", help="Comma-separated JEL codes (e.g. G12,G13)")
     parser.add_argument("--tags", default="", help="Comma-separated topic tags")
@@ -91,10 +91,10 @@ def main() -> int:
             f"  author = {{Kayum, Donald A}},\n"
             f"  title  = {{{args.title.strip()}}},\n"
             f"  year   = {{{year}}},\n"
-            f"  note   = {{Working Paper, Axiom Quantitative Research, London}}\n"
+            f"  note   = {{Working Paper, Independent Quantitative Research, London}}\n"
             f"}}"
         ),
-        "apa": f"Kayum, D. A. ({args.date.strip()}). {args.title.strip()} [Working paper]. Axiom Quantitative Research, London.",
+        "apa": f"Kayum, D. A. ({args.date.strip()}). {args.title.strip()} [Working paper]. Independent Quantitative Research, London.",
     }
 
     existing_idx = next((i for i, p in enumerate(papers) if p.get("id") == paper_id), None)

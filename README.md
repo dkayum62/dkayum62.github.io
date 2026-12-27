@@ -1,6 +1,6 @@
-# Axiom Quantitative Infrastructure & Research (`https://dkayum62.github.io/`)
+# Donald A Kayum, MA(Oxon) ACA — Quantitative Infrastructure & Research (`https://dkayum62.github.io/`)
 
-Official flagship marketing website and open research-paper hub for the **Axiom Quantitative Suite** and **Donald A Kayum, MA(Oxon) ACA**:
+Official flagship website and open research-paper hub for **Donald A Kayum, MA(Oxon) ACA**, showcasing three standalone institutional platforms:
 
 - **`axiomPRISM™ 2.0.0`** — Eight-desk Agency MBS, Three-Agency REMIC & Institutional `MSR v2.3` valuation and hedging suite
 - **`axiomCHORD™ 1.0.0`** — Standalone USD Term SOFR Interest Rate Derivatives, Exotics, `SABR-BGM3F` & Federal Reserve CCAR suite
@@ -21,6 +21,6 @@ Open `site/js/site.js` and paste a free [Formspree](https://formspree.io/) or [W
 
 ## Connecting a Custom Domain (`CNAME`)
 
-1. Purchase your domain (e.g., `axiomquant.com` or `axiomprism.com`).
+1. Purchase your domain (e.g., `donaldkayum.com` or a dedicated product domain).
 2. Copy `CNAME.example` to `CNAME` containing only your domain name (one line, no `https://`).
 3. Point your DNS `A` records (`185.199.108.153`–`185.199.111.153`) or `CNAME` (`dkayum62.github.io`) and enable **Enforce HTTPS** in GitHub Pages settings.
