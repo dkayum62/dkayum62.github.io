@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "updated": "2026-12-27",
+  "papers": [
+    {
+      "id": "kayum-2026-smoothness-frtb-mar32",
+      "status": "published",
+      "statusLabel": "Working Paper · Full PDF",
+      "category": "Agency MBS & FRTB",
+      "date": "November 2026",
+      "pages": 16,
+      "title": "Smoothness Matters More Than Fit: Why Unconstrained Tree Models Corrupt Agency MBS Convexity and Fail FRTB MAR32 P&L Attribution",
+      "authors": "Donald A Kayum, MA(Oxon) ACA",
+      "venue": "Working Paper (SSRN / Journal of Fixed Income Submission Track)",
+      "jel": ["G12", "G13", "G21", "C58"],
+      "tags": ["Agency MBS", "Option-Adjusted Convexity", "FRTB MAR32 PLA", "Monotone Lattice", "Dykstra Projection", "Prepayment Modeling"],
+      "pdf": "papers/Kayum_2026_Agency_MBS_Smoothness_and_FRTB_MAR32.pdf",
+      "ssrnUrl": "",
+      "summary": "Proves analytically and demonstrates empirically that second-derivative smoothness (C2) and global directional monotonicity matter strictly more than raw CPR RMSE for Agency MBS hedging and Basel FRTB MAR32 Profit & Loss Attribution.",
+      "abstract": "Machine-learning studies of U.S. Agency Mortgage-Backed Securities (MBS) routinely rank prepayment estimators by out-of-sample speed accuracy (CPR RMSE). On a live trading desk or bank ALM book, however, a prepayment model is differentiated twice with respect to interest rates to compute Option-Adjusted Duration (OAD), Option-Adjusted Convexity (OAC), and Taylor-expanded Risk-Theoretical P&L (RTPL). We prove analytically and demonstrate empirically that second-derivative smoothness (C2) and global directional monotonicity matter strictly more than raw speed fit. Unconstrained regression trees and bagged tree ensembles yield zero interior derivatives punctuated by Dirac-delta jumps at split boundaries, inflating 5 bps finite-difference OAC RMSE to 150.51 (single tree) and 110.20 (25-tree forest) versus 0.98 for a smooth monotone model. Crucially, under a 250-day Basel FRTB MAR32 Profit & Loss Attribution (PLA) test, even a C1-monotone piecewise cubic (PCHIP) model fails (RED zone, D_KS = 0.164) despite achieving the lowest CPR RMSE (0.668%), whereas Gaussian-convolved isotonic projection (PAVA + C-infinity kernel) preserves monotonicity globally and passes MAR32 in the GREEN zone across both baseline (Spearman = 0.9847, D_KS = 0.048) and stressed volatility regimes (Spearman = 0.9742, D_KS = 0.088). Alternating 2D Dykstra (1983) cone projection further eliminates 100% of monotonicity reversals (43.4% down to 0.0%) while reducing true-surface error by 60.3%.",
+      "highlights": [
+        "5 bps OAC RMSE: 150.51 (Tree) -> 0.98 (Smooth Monotone)",
+        "FRTB MAR32 PLA: GREEN Zone (Spearman 0.9847, D_KS 0.048)",
+        "C1 PCHIP fails MAR32 (RED, D_KS 0.164) despite lowest CPR RMSE",
+        "2D Dykstra Cone Projection: 43.4% -> 0.0% Monotonicity Reversals"
+      ],
+      "figures": [
+        {
+          "src": "assets/paper_fig1_scurve_and_greeks.svg",
+          "caption": "Figure 1: Step-function tree leaves vs. smooth monotone S-curves and resulting finite-difference OAD and OAC stability."
+        },
+        {
+          "src": "assets/paper_fig2_mar32_pla.svg",
+          "caption": "Figure 2: 250-day Basel FRTB MAR32 Profit & Loss Attribution (Spearman & Kolmogorov-Smirnov zones) across estimators."
+        }
+      ],
+      "bibtex": "@unpublished{kayum2026smoothness,\n  author = {Kayum, Donald A},\n  title  = {Smoothness Matters More Than Fit: Why Unconstrained Tree Models Corrupt Agency MBS Convexity and Fail FRTB MAR32 P\\&L Attribution},\n  year   = {2026},\n  month  = {November},\n  note   = {Working Paper, Axiom Quantitative Research, London}\n}",
+      "apa": "Kayum, D. A. (2026, November). Smoothness matters more than fit: Why unconstrained tree models corrupt Agency MBS convexity and fail FRTB MAR32 P&L attribution [Working paper]. Axiom Quantitative Research, London."
+    },
+    {
+      "id": "kayum-2027-sabr-pde-rfr-caplets",
+      "status": "forthcoming",
+      "statusLabel": "Forthcoming · Q1 2027",
+      "category": "Interest Rate Derivatives",
+      "date": "Q1 2027 (Forthcoming)",
+      "pages": null,
+      "title": "Conservative 1D Fokker-Planck Calibration of Pure Normal SABR (beta = 0) and Global Regularized RFR Caplet Stripping",
+      "authors": "Donald A Kayum, MA(Oxon) ACA",
+      "venue": "Axiom Quantitative Research Working Paper Series",
+      "jel": ["G12", "G13", "C63"],
+      "tags": ["Pure Normal SABR", "Fokker-Planck PDE", "SOFR Caplets", "SABR-BGM3F", "Butterfly Arbitrage"],
+      "pdf": null,
+      "ssrnUrl": "",
+      "summary": "Develops a strictly butterfly-arbitrage-free 1D conservative Fokker-Planck PDE solver for Pure Normal SABR (beta = 0) coupled with global regularized RFR caplet stripping across USD Term SOFR and swaption volatility cubes.",
+      "abstract": "Standard asymptotic Hagan expansions for normal and shifted-lognormal SABR break down in deep out-of-the-money wings and low-rate regimes, producing negative implied risk-neutral densities and calendar/butterfly arbitrage across swaption and caplet surfaces. We implement a conservative finite-volume 1D Fokker-Planck PDE formulation for Pure Normal SABR (beta = 0) that preserves non-negative transition density by construction across 91/91 live USD SOFR swaption expiry-tenor smiles (0.35 bp RMSE). Coupled with dual-mode global Tikhonov-regularized RFR caplet stripping (1.03 bp ATM RMSE) inside a decoupled QuantLib convention layer and Numba float64 stochastic-volatility forward market model (SABR-BGM3F), the framework eliminates exotic pricing arbitrage across Bermudan swaptions, CMS spread options, and barrier caps while supporting 260-day full-revaluation Historical VaR and 15x15 Cross-Gamma MTD P&L attribution.",
+      "highlights": [
+        "91 / 91 Live USD SOFR Smiles Strictly Butterfly-Arbitrage-Free",
+        "0.35 bp Swaption Skew RMSE · 1.03 bp Global RFR Caplet Strip",
+        "Benchmarking SABR-BGM3F vs. HW2F-GSR, LGM1F & G2++",
+        "260-Day Full-Revaluation VaR, FRTB ES & Fed CCAR Stress"
+      ],
+      "figures": [],
+      "bibtex": "@unpublished{kayum2027sabr_rfr,\n  author = {Kayum, Donald A},\n  title  = {Conservative 1D Fokker-Planck Calibration of Pure Normal SABR ($\\beta = 0$) and Global Regularized RFR Caplet Stripping},\n  year   = {2027},\n  note   = {Forthcoming Working Paper, Axiom Quantitative Research, London}\n}",
+      "apa": "Kayum, D. A. (2027). Conservative 1D Fokker-Planck calibration of pure normal SABR (beta = 0) and global regularized RFR caplet stripping [Forthcoming working paper]. Axiom Quantitative Research, London."
+    },
+    {
+      "id": "kayum-2027-msr-cash-vm-trap",
+      "status": "forthcoming",
+      "statusLabel": "Forthcoming · Q1 2027",
+      "category": "MSR & Liquidity Risk",
+      "date": "Q1 2027 (Forthcoming)",
+      "pages": null,
+      "title": "The Non-Linear T+1 Cash Variation Margin Trap in Single-Family MSR Hedging: Option Frontiers, Basel III CET1 Cliffs, and GNMA RBCR",
+      "authors": "Donald A Kayum, MA(Oxon) ACA",
+      "venue": "Axiom Quantitative Research Working Paper Series",
+      "jel": ["G21", "G28", "G32"],
+      "tags": ["MSR Hedging", "Variation Margin", "Basel III CET1", "GNMA APM 22-09", "Recapture Mismatch"],
+      "pdf": null,
+      "ssrnUrl": "",
+      "summary": "Analyzes why linear swap and TBA hedges expose mortgage servicers to acute T+1 cash variation-margin drains during rate sell-offs despite offsetting illiquid MSR valuation gains, and constructs capital-aware option and collar carry frontiers.",
+      "abstract": "Single-family Mortgage Servicing Rights (MSRs) exhibit pronounced negative duration and sharp negative convexity in interest-rate rallies, motivating servicers to hedge duration with cleared SOFR swaps and Agency TBAs. In abrupt rate sell-offs, however, linear hedges generate immediate T+1 cleared cash variation-margin outflows while offsetting MSR fair-value markups remain illiquid non-cash gains that can simultaneously breach Basel III 25% CET1 deduction ceilings and Ginnie Mae APM 22-09 6% Risk-Based Capital Ratios (RBCR). Using a canonical agency-split (GSE vs. GNMA; Non-Judicial vs. Judicial) 240-month cash-flow engine linked to a Pure Normal SABR option surface, we quantify the GAAP (0% recapture) versus economic retention (35% recapture) hedge-mismatch bridge and derive six-structure receiver-swaption and collar carry frontiers delivering strictly $0 selloff Cash VM.",
+      "highlights": [
+        "Exact $0 Selloff Cash VM Floor via Long Receiver Swaptions",
+        "Two-Sided Enterprise Survival Matrix (Rally Warehouse vs. Selloff VM)",
+        "Canonical GSE 4m Stop-Advance vs. Uncapped GNMA Advancing & EBO",
+        "GAAP (0%) vs. Economic Retention (35%) Hedge-Mismatch Bridge"
+      ],
+      "figures": [],
+      "bibtex": "@unpublished{kayum2027msr_vm,\n  author = {Kayum, Donald A},\n  title  = {The Non-Linear T+1 Cash Variation Margin Trap in Single-Family MSR Hedging: Option Frontiers, Basel III CET1 Cliffs, and GNMA RBCR},\n  year   = {2027},\n  note   = {Forthcoming Working Paper, Axiom Quantitative Research, London}\n}",
+      "apa": "Kayum, D. A. (2027). The non-linear T+1 cash variation margin trap in single-family MSR hedging: Option frontiers, Basel III CET1 cliffs, and GNMA RBCR [Forthcoming working paper]. Axiom Quantitative Research, London."
+    },
+    {
+      "id": "kayum-2027-energy-sabr-var",
+      "status": "forthcoming",
+      "statusLabel": "Forthcoming · Q2 2027",
+      "category": "Energy & Commodities",
+      "date": "Q2 2027 (Forthcoming)",
+      "pages": null,
+      "title": "Sculpted Monthly Energy Portfolios Under SABR Delta-Grid Volatility Surfaces and 260-Day Full-Revaluation Historical VaR",
+      "authors": "Donald A Kayum, MA(Oxon) ACA",
+      "venue": "Axiom Quantitative Research Working Paper Series",
+      "jel": ["G13", "Q41", "C63"],
+      "tags": ["Energy Derivatives", "SABR Volatility Surface", "WTI / Natural Gas / NGLs", "Historical VaR", "ASC 820"],
+      "pdf": null,
+      "ssrnUrl": "",
+      "summary": "Examines cross-commodity valuation, sculpted monthly scheduling, and full-revaluation Historical VaR / CVaR across 18 crude, natural gas, basis-hub, and Mont Belvieu NGL instruments.",
+      "abstract": "Producer and merchant energy hedging books span monthly sculpted strips of swaps, collars, and options across crude benchmarks (WTI, Brent), natural gas (Henry Hub, regional basis hubs), and natural gas liquids (Mont Belvieu propane, isobutane, normal butane, and natural gasoline). Linear delta-gamma VaR approximations systematically misstate tail exposure when basis spreads invert or skew steepens across tenors. We formulate a vectorized SABR delta-grid volatility calibration and 260-day full-revaluation Historical VaR and Conditional VaR (CVaR) engine anchored to SOFR OIS discounting, demonstrating audit-grade ASC 820 fair-value reconciliation and model-risk governance across illiquid non-core indices.",
+      "highlights": [
+        "18 Energy Products: Crude, Natural Gas, Basis Hubs & NGLs",
+        "SABR Delta-Grid Volatility Calibration Across Sculpted Strips",
+        "260-Day Full-Revaluation Historical VaR & CVaR Tail Risk",
+        "Audit-Grade ASC 820 Fair-Value & Non-Core Index Governance"
+      ],
+      "figures": [],
+      "bibtex": "@unpublished{kayum2027energy_sabr,\n  author = {Kayum, Donald A},\n  title  = {Sculpted Monthly Energy Portfolios Under SABR Delta-Grid Volatility Surfaces and 260-Day Full-Revaluation Historical VaR},\n  year   = {2027},\n  note   = {Forthcoming Working Paper, Axiom Quantitative Research, London}\n}",
+      "apa": "Kayum, D. A. (2027). Sculpted monthly energy portfolios under SABR delta-grid volatility surfaces and 260-day full-revaluation historical VaR [Forthcoming working paper]. Axiom Quantitative Research, London."
+    }
+  ]
+}

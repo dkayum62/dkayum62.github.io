@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="canonical" href="https://dkayum62.github.io/research.html" />
+  <link rel="icon" type="image/png" href="assets/axiomprism_favicon_64.png" />
+  <title>Research Papers &amp; Working Papers — Axiom Quantitative Research</title>
+  <meta name="description" content="Open-access quantitative finance working papers on Agency MBS prepayment smoothness, FRTB MAR32 P&amp;L Attribution, Pure Normal SABR PDEs, MSR liquidity traps, and energy volatility surfaces by Donald A Kayum, MA(Oxon) ACA." />
+  <link rel="stylesheet" href="css/site.css" />
+</head>
+<body>
+
+  <nav class="site-nav" aria-label="Main Navigation">
+    <div class="nav-inner">
+      <a class="nav-brand" href="index.html">
+        <img src="assets/axiomprism_favicon_64.png" alt="Axiom emblem" />
+        <span>Axiom Quantitative</span>
+        <span class="nav-brand-sub">Suite &amp; Research</span>
+      </a>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu">Menu</button>
+      <div class="nav-menu" id="nav-menu">
+        <a href="index.html">Overview</a>
+        <a href="platforms.html">Platforms</a>
+        <a href="research.html" class="active">Research Papers</a>
+        <a href="advisory.html">Books &amp; Advisory</a>
+        <a href="https://dkayum62.github.io/agency-mbs/" target="_blank" rel="noopener">MBS Portal &nearr;</a>
+        <a href="advisory.html#contact" class="nav-btn">Request Briefing</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero compact">
+    <div class="container">
+      <div class="eyebrow">Axiom Quantitative Research &middot; Working Paper Series</div>
+      <h1>Research Papers &amp; Technical Notes</h1>
+      <p class="hero-lead">
+        Empirical and mathematical research examining prepayment smoothness, Basel <code>FRTB MAR32</code> P&amp;L attribution, arbitrage-free volatility PDEs, servicing liquidity traps, and cross-commodity risk modeling. All published working papers include direct PDF access, inline viewing, and ready-to-copy <code>BibTeX</code> / <code>APA</code> citations.
+      </p>
+    </div>
+  </header>
+
+  <section>
+    <div class="container">
+      <div class="research-controls">
+        <div class="filter-pills" id="research-filters" role="group" aria-label="Filter papers by topic"></div>
+        <div style="display:flex;align-items:center;gap:0.85rem;flex-wrap:wrap;">
+          <span id="research-count" style="font-size:0.84rem;color:#52627a;font-weight:600;"></span>
+          <input type="search" id="research-search" class="search-input" placeholder="Search title, abstract, JEL, topic&hellip;" aria-label="Search research papers" />
+        </div>
+      </div>
+
+      <div id="research-catalog" aria-live="polite">
+        <div class="card"><p>Loading research papers&hellip;</p></div>
+      </div>
+
+      <div class="card gold" style="margin-top:2rem;">
+        <h3>Research Standards, Citations &amp; Collaboration</h3>
+        <p>
+          Working papers published here present self-contained mathematical formulations, reproducible numerical benchmarks, and regulatory model-risk diagnostics aligned with <code>FRB SR 11-7</code>, <code>SR 26-2</code>, <code>UK PRA SS1/23</code>, and <code>BCBS FRTB MAR32</code>. Academic reviewers, journal editors, university faculty, and institutional MRM teams interested in preprint notifications, seminar presentations, or technical discussions are welcome to reach out via the <a href="advisory.html#contact"><strong>Research &amp; Advisory Inquiry page</strong></a>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>&copy; 2026 Donald A Kayum, MA(Oxon) ACA</strong> &middot; Axiom Quantitative Infrastructure &amp; Research &middot; London, United Kingdom
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Overview</a>
+        <a href="platforms.html">Platforms</a>
+        <a href="advisory.html">Books &amp; Advisory</a>
+        <a href="https://dkayum62.github.io/agency-mbs/" target="_blank" rel="noopener">Agency MBS Portal</a>
+        <a href="advisory.html#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Inline PDF Reader Modal -->
+  <div class="pdf-modal" id="pdf-modal" hidden role="dialog" aria-modal="true" aria-labelledby="pdf-modal-title">
+    <div class="pdf-modal-dialog">
+      <div class="pdf-modal-head">
+        <span class="pdf-modal-title" id="pdf-modal-title">Research Paper</span>
+        <div class="btn-row">
+          <a class="btn btn-gold btn-sm" id="pdf-modal-download" href="#" download>Download PDF</a>
+          <button type="button" class="btn btn-outline-light btn-sm" id="pdf-modal-close">Close &times;</button>
+        </div>
+      </div>
+      <iframe class="pdf-modal-frame" id="pdf-modal-frame" title="Inline Research Paper PDF Viewer" src="about:blank"></iframe>
+    </div>
+  </div>
+
+  <script src="js/site.js"></script>
+</body>
+</html>

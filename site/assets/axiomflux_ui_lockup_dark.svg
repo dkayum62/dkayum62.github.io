@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="284" viewBox="0 0 1060 284">
+  <defs>
+    <radialGradient id="af_dk_haloCyan" gradientUnits="userSpaceOnUse" cx="128.067" cy="142" r="126.067">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.28"/>
+      <stop offset="0.52" stop-color="#38BDF8" stop-opacity="0.09"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="af_dk_haloViolet" gradientUnits="userSpaceOnUse" cx="140.547" cy="146.16" r="115.981">
+      <stop offset="0" stop-color="#A855F7" stop-opacity="0.25"/>
+      <stop offset="0.55" stop-color="#A855F7" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="af_dk_spectralStroke" gradientUnits="userSpaceOnUse" x1="24.067" y1="38" x2="232.067" y2="246">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="0.26" stop-color="#6366F1"/>
+      <stop offset="0.52" stop-color="#A855F7"/>
+      <stop offset="0.74" stop-color="#EC4899"/>
+      <stop offset="0.88" stop-color="#F59E0B"/>
+      <stop offset="1" stop-color="#FBBF24"/>
+    </linearGradient>
+    <linearGradient id="af_dk_axiomFill" gradientUnits="userSpaceOnUse" x1="255.573" y1="84.8" x2="602.812" y2="199.2">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="0.45" stop-color="#7DD3FC"/>
+      <stop offset="0.78" stop-color="#BAE6FD"/>
+      <stop offset="1" stop-color="#C4B5FD"/>
+    </linearGradient>
+    <linearGradient id="af_dk_fluxFill" gradientUnits="userSpaceOnUse" x1="608.532" y1="84.8" x2="980" y2="199.2">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.60" stop-color="#F8FAFC"/>
+      <stop offset="0.85" stop-color="#FEF3C7"/>
+      <stop offset="1" stop-color="#FDE68A"/>
+    </linearGradient>
+  </defs>
+  <circle cx="128.067" cy="142" r="126.067" fill="url(#af_dk_haloCyan)"/>
+  <circle cx="140.547" cy="146.16" r="115.981" fill="url(#af_dk_haloViolet)"/>
+
+  <!-- Outer Spectral Hexagon & Diagonal Struts -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M128.067,38 L218.133,90 L218.133,194 L128.067,246 L38,194 L38,90 Z M38,90 L218.133,194 M218.133,90 L38,194 M38,90 L128.067,246 M218.133,90 L128.067,246" stroke="url(#af_dk_spectralStroke)" stroke-opacity="0.28" stroke-width="8.892"/>
+    <path d="M128.067,38 L218.133,90 L218.133,194 L128.067,246 L38,194 L38,90 Z M38,90 L218.133,194 M218.133,90 L38,194 M38,90 L128.067,246 M218.133,90 L128.067,246" stroke="url(#af_dk_spectralStroke)" stroke-opacity="0.96" stroke-width="4.6"/>
+  </g>
+
+  <!-- Centerpiece: 3-D Crystal -->
+  <g>
+    <polygon points="87.08,95.85 135.95,88.58 147.63,91.24" fill="#38BDF8" fill-opacity="0.52"/>
+    <polygon points="87.08,95.85 71.98,157.08 78.82,138.07" fill="#38BDF8" fill-opacity="0.55"/>
+    <polygon points="147.63,91.24 135.95,88.58 189.50,125.48" fill="#6366F1" fill-opacity="0.35"/>
+    <polygon points="78.82,138.07 71.98,157.08 105.55,200.40" fill="#F59E0B" fill-opacity="0.38"/>
+    <polygon points="87.08,95.85 78.82,138.07 135.95,88.58" fill="#38BDF8" fill-opacity="0.68"/>
+    <polygon points="151.81,161.07 189.50,125.48 135.95,88.58" fill="#A855F7" fill-opacity="0.38"/>
+    <polygon points="105.55,200.40 151.81,161.07 78.82,138.07" fill="#F59E0B" fill-opacity="0.40"/>
+    <polygon points="135.95,88.58 78.82,138.07 151.81,161.07" fill="#38BDF8" fill-opacity="0.58"/>
+  </g>
+  <g fill="none" stroke-linecap="round">
+    <line x1="87.08" y1="95.85" x2="135.95" y2="88.58" stroke="#7DD3FC" stroke-opacity="0.94" stroke-width="2.35"/>
+    <line x1="87.08" y1="95.85" x2="71.98" y2="157.08" stroke="#7DD3FC" stroke-opacity="0.94" stroke-width="2.35"/>
+    <line x1="147.63" y1="91.24" x2="189.50" y2="125.48" stroke="#C084FC" stroke-opacity="0.92" stroke-width="2.35"/>
+    <line x1="105.55" y1="200.40" x2="151.81" y2="161.07" stroke="#FFFFFF" stroke-opacity="0.96" stroke-width="2.75"/>
+    <line x1="105.55" y1="200.40" x2="71.98" y2="157.08" stroke="#FBBF24" stroke-opacity="0.92" stroke-width="2.35"/>
+  </g>
+
+  <!-- Wordmark: axiomFLUX™ -->
+  <text x="262" y="176" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="112" font-weight="500" letter-spacing="-2.5" fill="url(#af_dk_axiomFill)">axiom<tspan font-weight="800" fill="url(#af_dk_fluxFill)">FLUX</tspan><tspan font-size="38" dy="-54" font-weight="700" fill="#94A3B8">™</tspan></text>
+  <text x="266" y="218" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" font-weight="700" letter-spacing="4.2" fill="#94A3B8">ENERGY COMMODITIES · VALUATION &amp; RISK</text>
+</svg>

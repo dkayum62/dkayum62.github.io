@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="canonical" href="https://dkayum62.github.io/platforms.html" />
+  <link rel="icon" type="image/png" href="assets/axiomprism_favicon_64.png" />
+  <title>Platforms &amp; Quantitative Infrastructure — Axiom Suite (PRISM, CHORD, FLUX)</title>
+  <meta name="description" content="Technical architecture and institutional capabilities of axiomPRISM™ 2.0.0 (Agency MBS, REMIC &amp; MSR v2.3), axiomCHORD™ 1.0.0 (USD Term SOFR IRD &amp; Exotics), and axiomFLUX™ 2.0 (Energy Commodities &amp; VaR)." />
+  <link rel="stylesheet" href="css/site.css" />
+</head>
+<body>
+
+  <nav class="site-nav" aria-label="Main Navigation">
+    <div class="nav-inner">
+      <a class="nav-brand" href="index.html">
+        <img src="assets/axiomprism_favicon_64.png" alt="Axiom emblem" />
+        <span>Axiom Quantitative</span>
+        <span class="nav-brand-sub">Suite &amp; Research</span>
+      </a>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu">Menu</button>
+      <div class="nav-menu" id="nav-menu">
+        <a href="index.html">Overview</a>
+        <a href="platforms.html" class="active">Platforms</a>
+        <a href="research.html">Research Papers</a>
+        <a href="advisory.html">Books &amp; Advisory</a>
+        <a href="https://dkayum62.github.io/agency-mbs/" target="_blank" rel="noopener">MBS Portal &nearr;</a>
+        <a href="advisory.html#contact" class="nav-btn">Request Briefing</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero compact">
+    <div class="container">
+      <div class="eyebrow">Institutional Valuation, Volatility &amp; Risk Infrastructure</div>
+      <h1>The Axiom Quantitative Suite</h1>
+      <p class="hero-lead">
+        Three purpose-built institutional platforms sharing a disciplined two-layer engineering design: exact QuantLib market-convention curve plumbing decoupled cleanly from deterministic float64 <code>NumPy</code>/<code>Numba</code> numerical kernels and thin-client desk workspaces.
+      </p>
+    </div>
+  </header>
+
+  <section class="dark" id="explorer">
+    <div class="container">
+      <div class="suite-tabs" role="tablist" aria-label="Select Axiom Platform">
+        <button type="button" class="suite-tab active" role="tab" aria-selected="true" data-platform="prism">
+          <span class="st-kicker">Agency MBS &middot; REMIC &middot; MSR v2.3</span>
+          <span class="st-title">axiomPRISM&#8482; 2.0.0</span>
+          <span class="st-sub">8 Desks &middot; 348k+ Tranches &middot; 4-Ch Hazards &middot; Cash VM Trap</span>
+        </button>
+        <button type="button" class="suite-tab" role="tab" aria-selected="false" data-platform="chord">
+          <span class="st-kicker">USD Term SOFR IRD &amp; Exotics</span>
+          <span class="st-title">axiomCHORD&#8482; 1.0.0</span>
+          <span class="st-sub">Pure Normal SABR PDE &middot; SABR-BGM3F &middot; MTD Gamma &middot; CCAR</span>
+        </button>
+        <button type="button" class="suite-tab" role="tab" aria-selected="false" data-platform="flux">
+          <span class="st-kicker">Energy Commodities &amp; Vol Surfaces</span>
+          <span class="st-title">axiomFLUX&#8482; 2.0</span>
+          <span class="st-sub">18 Energy Products &middot; SABR Delta-Grid &middot; 260D Full-Reval VaR</span>
+        </button>
+      </div>
+
+      <!-- PANEL 1: axiomPRISM 2.0.0 -->
+      <div class="platform-detail-panel" data-platform="prism" role="tabpanel" id="prism">
+        <div class="section-header" style="margin-bottom:1.1rem;">
+          <h2>axiomPRISM&#8482; 2.0.0 &middot; Agency MBS, REMIC &amp; MSR v2.3</h2>
+          <div class="btn-row">
+            <a class="btn btn-gold btn-sm" href="https://dkayum62.github.io/agency-mbs/" target="_blank" rel="noopener">Dedicated MBS Portal &nearr;</a>
+            <a class="btn btn-crimson btn-sm" href="advisory.html?track=axiomPRISM%202.0.0%20Platform%20Demo#contact">Request Demo</a>
+          </div>
+        </div>
+        <p style="margin-top:0;">
+          An eight-desk institutional fixed-income suite spanning Single-Family Agency Pass-Throughs (<code>UMBS</code>, <code>FNMA</code>, <code>FHLMC</code>, <code>GNMA I/II</code>), Specified Pools, Wrappers (<code>Supers</code>/<code>Megas</code>/<code>Giants</code>/<code>Platinums</code>), post-LIBOR <code>SOFR</code>/<code>CMT</code> ARMs, three-agency prospectus <code>REMIC</code>s, and Single-Family <code>MSR v2.3</code> valuation and liquidity hedging.
+        </p>
+
+        <div class="grid-2" style="margin:1.4rem 0;">
+          <div class="card prism">
+            <h3>Prepayment Physics &amp; Smooth Calibration</h3>
+            <ul class="spec-list">
+              <li>Clean-room 4-channel loan-level competing hazards (Voluntary Refi, Turnover, Curtailment, Involuntary <code>EBO</code>) + multi-moment Gauss-Hermite quadrature.</li>
+              <li>Deterministic U.S. business closing-day normalization and causal 6-week primary mortgage rate-lock lags; <code>0</code> monotonicity violations across <code>&minus;400..+400 bps</code>.</li>
+              <li>Wins <code>9 / 9</code> blind 18-month out-of-sample sleeves (<code>59.8%</code> 4-Ch OOT R&sup2;), <code>&minus;38.5%</code> proper <code>CRPS</code> reduction, <code>89.4%</code> nominal 90% coverage.</li>
+              <li><em>C</em>&sup2; smooth orthogonal risk-neutral calibration: <code>0.9883</code> unseen holdout price R&sup2; and <code>0.498y</code> OAD MAE (<code>N = 1,224</code>).</li>
+            </ul>
+          </div>
+          <div class="card crimson">
+            <h3>REMIC Studio, MSR v2.3 &amp; 5-Layer Uncertainty</h3>
+            <ul class="spec-list">
+              <li>Compiled prospectus waterfall bytecode across <code>1,385+</code> real <code>FNR</code>/<code>FHR</code>/<code>GNR</code> deals (<code>348,000+</code> tranches) with <code>&lt; 1e&minus;10</code> monthly cash-flow conservation.</li>
+              <li><code>MSR v2.3</code> canonical GSE vs. GNMA and Non-Judicial vs. Judicial splits with exact <code>$0.000M</code> 240-month parity across MTM and Bulk/ESS/Co-Issue Pro Forma.</li>
+              <li>Non-linear <code>T+1</code> Cash VM liquidity trap modeling (<code>$0</code> selloff VM on long options), <code>Basel III</code> <code>25%</code> CET1 cliff, and <code>GNMA APM 22-09</code> <code>6%</code> RBCR.</li>
+              <li>5-layer pricing uncertainty: Coupled CIR prepayment vol, positive 7-pt Unscented Transform, Entropic <code>MRVA &ge; 0</code>, and 6-sleeve NIG <code>BOCPD</code>.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="figure-frame light">
+          <img src="assets/showcase_v200_platform_benchmarks.png" alt="axiomPRISM 2.0.0 OOT Prepayment Validation and MSR v2.3 Cash VM Frontier" />
+        </div>
+      </div>
+
+      <!-- PANEL 2: axiomCHORD 1.0.0 -->
+      <div class="platform-detail-panel" data-platform="chord" role="tabpanel" id="chord" hidden>
+        <div class="section-header" style="margin-bottom:1.1rem;">
+          <h2>axiomCHORD&#8482; 1.0.0 &middot; USD Term SOFR IRD &amp; Exotics</h2>
+          <a class="btn btn-crimson btn-sm" href="advisory.html?track=axiomCHORD%20IRD%20Platform%20Demo#contact">Request IRD Demo</a>
+        </div>
+        <p style="margin-top:0;">
+          A standalone two-layer institutional valuation, risk, cross-gamma attribution, and Federal Reserve CCAR stress-testing platform for USD Interest Rate Swaps, Basis Swaps, Caps/Floors, European Swaptions, and Exotic Interest Rate Options.
+        </p>
+
+        <div class="grid-2" style="margin:1.4rem 0;">
+          <div class="card chord">
+            <h3>Multi-Curve Plumbing &amp; Arbitrage-Free Volatility</h3>
+            <ul class="spec-list">
+              <li><strong>Layer 1 (QuantLib):</strong> Historical EOD SOFR discount curves (<code>0.0000 bp</code> base repricing), CME Term SOFR (<code>1M/3M/6M</code>) and US Prime multi-curve projection layers, and <code>6M..30Y</code> KRD + Index Basis Jacobians.</li>
+              <li><strong>Pure Normal SABR (&beta; = 0) 1D PDE:</strong> Conservative finite-volume Fokker-Planck solver delivering <code>91 / 91</code> strictly butterfly-arbitrage-free smiles at <code>0.35 bp</code> RMSE.</li>
+              <li><strong>Global Regularized Caplet Stripping:</strong> Dual-mode Tikhonov-regularized forward-looking Term SOFR &amp; in-arrears RFR caplet stripping (<code>1.03 bp</code> ATM RMSE).</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Exotics, Full-Reval VaR, Attribution &amp; CCAR</h3>
+            <ul class="spec-list">
+              <li><strong>Multi-Model Option Engine:</strong> Universal default <code>SABR-BGM3F</code> (<code>3+1F</code> SV-LMM) alongside six benchmark models (<code>SABR</code>, <code>HW2F-GSR</code>, <code>SABR-HW2F</code>, <code>BGM3F</code>, <code>LGM1F</code>, <code>G2++</code>).</li>
+              <li><strong>Exotic Product Scope:</strong> Digitals, CMS coupons/caps/floors/spreads, Bermudan swaptions, callable swaps, range accruals, and knock-in/knock-out barrier caps &amp; floors.</li>
+              <li><strong>Risk &amp; Attribution:</strong> 260-day full-revaluation Historical VaR &amp; <code>FRTB MAR32</code> ES, temporal MTD P&amp;L attribution with full <code>15&times;15</code> Cross-Gamma Hessian, and side-by-side 2025 vs. 2026 Federal Reserve CCAR stress testing.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="figure-frame">
+          <img src="assets/axiomchord_3d_hero.png" alt="axiomCHORD 3D Brand Hero — USD Term SOFR Interest Rate Derivatives Platform" />
+        </div>
+      </div>
+
+      <!-- PANEL 3: axiomFLUX 2.0 -->
+      <div class="platform-detail-panel" data-platform="flux" role="tabpanel" id="flux" hidden>
+        <div class="section-header" style="margin-bottom:1.1rem;">
+          <h2>axiomFLUX&#8482; 2.0 &middot; Energy Commodities Valuation &amp; Risk</h2>
+          <a class="btn btn-crimson btn-sm" href="advisory.html?track=axiomFLUX%20Energy%20Platform%20Demo#contact">Request Energy Demo</a>
+        </div>
+        <p style="margin-top:0;">
+          Institutional energy derivatives valuation, SABR delta-grid volatility surface calibration, sculpted monthly schedule management, and 260-day full-revaluation Historical VaR / CVaR platform structured identically to the sibling Axiom Suite platforms.
+        </p>
+
+        <div class="grid-2" style="margin:1.4rem 0;">
+          <div class="card flux">
+            <h3>18-Product Cross-Commodity Coverage &amp; SABR</h3>
+            <ul class="spec-list">
+              <li><strong>Crude Benchmarks:</strong> WTI Crude Oil (<code>CL</code>) and Brent Crude Oil (<code>CO</code>) futures strips and delta-grid volatility surfaces.</li>
+              <li><strong>Natural Gas &amp; Regional Basis:</strong> Henry Hub Natural Gas (<code>NG</code>) and regional physical basis hubs (including WAHA basis swap valuation methodology).</li>
+              <li><strong>Mont Belvieu NGLs:</strong> Propane, Isobutane, Normal Butane, and Natural Gasoline with transparent non-core index proxy &amp; extrapolation governance.</li>
+              <li><strong>SABR Delta-Grid Calibration:</strong> Arbitrage-consistent skew calibration anchored to live SOFR OIS discounting (<code>DTE 0..1,666</code>).</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Sculpted Portfolios, 260D Full-Reval VaR &amp; Governance</h3>
+            <ul class="spec-list">
+              <li><strong>Sculpted Trade Lifecycle:</strong> Interactive trade ticket management, sculpted monthly volume schedules for producer swaps, costless collars, and three-way options, plus isolated What-If portfolio cloning.</li>
+              <li><strong>260-Day Full-Revaluation VaR / CVaR:</strong> Captures non-linear collar gamma, vol-surface skew shifts, and basis inversions without linear delta-normal shortcuts.</li>
+              <li><strong>Audit &amp; MRM Documentation:</strong> Complete product model specifications (<code>MS-01</code> through <code>MS-08</code>), conservation audits, and <code>ASC 820</code> fair-value reconciliation packs.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="figure-frame">
+          <img src="assets/axiom_suite_architecture_overview.png" alt="Axiom Suite Two-Layer Architecture including axiomFLUX 2.0 Energy Commodities" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="comparison">
+    <div class="container">
+      <div class="section-header">
+        <h2>Cross-Suite Capabilities Matrix</h2>
+        <a class="btn btn-outline-dark btn-sm" href="research.html">Read Supporting Research &rarr;</a>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Dimension</th>
+              <th>axiomPRISM&#8482; 2.0.0</th>
+              <th>axiomCHORD&#8482; 1.0.0</th>
+              <th>axiomFLUX&#8482; 2.0</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Primary Asset Class</strong></td>
+              <td>U.S. Agency MBS, Wrappers, ARMs, REMICs &amp; MSRs</td>
+              <td>USD Term SOFR IRD Swaps, Caps, Swaptions &amp; Exotics</td>
+              <td>Crude Oil, Natural Gas, Regional Basis &amp; NGLs</td>
+            </tr>
+            <tr>
+              <td><strong>Core Numerical Engine</strong></td>
+              <td>Float64 Numba reverse-mode adjoints, 4-Ch hazards, GH-9pt, compiled REMIC AST</td>
+              <td>Pure Normal SABR (<code>&beta; = 0</code>) 1D PDE, RFR caplet strip &amp; <code>SABR-BGM3F</code></td>
+              <td>Vectorized SABR delta-grid vol surfaces &amp; sculpted monthly strip pricer</td>
+            </tr>
+            <tr>
+              <td><strong>Risk &amp; Stress Framework</strong></td>
+              <td>9-KRD, Warped <em>C</em>&sup2; Cube, FRTB Hybrid HVaR, 5-Layer MRVA, T+1 Cash VM Trap</td>
+              <td>260D Full-Reval VaR / FRTB ES, <code>15&times;15</code> Cross-Gamma MTD, Fed CCAR</td>
+              <td>260-Day Full-Reval Historical VaR / CVaR, skew/basis stress &amp; What-If clones</td>
+            </tr>
+            <tr>
+              <td><strong>Governance &amp; Accounting</strong></td>
+              <td>SR 11-7 / SR 26-2, PRA SS1/23, 6-Sleeve BOCPD, ASC 310-20/860-50, Basel III / RBCR</td>
+              <td>SR 11-7 / SR 26-2, FRTB MAR32 PLA, CCAR 13Q, deterministic model telemetry</td>
+              <td>SR 11-7 Product Specs (MS-01..MS-08), ASC 820 reconciliation &amp; MRM responses</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>&copy; 2026 Donald A Kayum, MA(Oxon) ACA</strong> &middot; Axiom Quantitative Infrastructure &amp; Research &middot; London, United Kingdom
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Overview</a>
+        <a href="research.html">Research Papers</a>
+        <a href="advisory.html">Books &amp; Advisory</a>
+        <a href="https://dkayum62.github.io/agency-mbs/" target="_blank" rel="noopener">Agency MBS Portal</a>
+        <a href="advisory.html#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/site.js"></script>
+</body>
+</html>

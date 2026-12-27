@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="284" viewBox="0 0 1120 284">
+  <defs>
+    <radialGradient id="ac_dk_haloCyan" gradientUnits="userSpaceOnUse" cx="128.067" cy="142" r="126.067">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.28"/>
+      <stop offset="0.52" stop-color="#38BDF8" stop-opacity="0.09"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ac_dk_haloViolet" gradientUnits="userSpaceOnUse" cx="140.547" cy="146.16" r="115.981">
+      <stop offset="0" stop-color="#A855F7" stop-opacity="0.25"/>
+      <stop offset="0.55" stop-color="#A855F7" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ac_dk_spectralStroke" gradientUnits="userSpaceOnUse" x1="24.067" y1="38" x2="232.067" y2="246">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="0.26" stop-color="#6366F1"/>
+      <stop offset="0.52" stop-color="#A855F7"/>
+      <stop offset="0.74" stop-color="#EC4899"/>
+      <stop offset="0.88" stop-color="#F59E0B"/>
+      <stop offset="1" stop-color="#FBBF24"/>
+    </linearGradient>
+    <linearGradient id="ac_dk_prismEdge" gradientUnits="userSpaceOnUse" x1="39.667" y1="38" x2="216.467" y2="246">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.50" stop-color="#E0F2FE"/>
+      <stop offset="0.82" stop-color="#DDD6FE"/>
+      <stop offset="1" stop-color="#FDE68A"/>
+    </linearGradient>
+    <linearGradient id="ac_dk_axiomFill" gradientUnits="userSpaceOnUse" x1="255.573" y1="84.8" x2="602.812" y2="199.2">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="0.45" stop-color="#7DD3FC"/>
+      <stop offset="0.78" stop-color="#BAE6FD"/>
+      <stop offset="1" stop-color="#C4B5FD"/>
+    </linearGradient>
+    <linearGradient id="ac_dk_chordFill" gradientUnits="userSpaceOnUse" x1="608.532" y1="84.8" x2="1040" y2="199.2">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.60" stop-color="#F8FAFC"/>
+      <stop offset="0.85" stop-color="#E0F2FE"/>
+      <stop offset="1" stop-color="#EDE9FE"/>
+    </linearGradient>
+  </defs>
+  <circle cx="128.067" cy="142" r="126.067" fill="url(#ac_dk_haloCyan)"/>
+  <circle cx="140.547" cy="146.16" r="115.981" fill="url(#ac_dk_haloViolet)"/>
+
+  <!-- Identical axiomPRISM Outer Spectral Hexagon & Diagonal Struts -->
+  <g id="ac_dk_spectral_hex_struts" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M128.067,38 L218.133,90 L218.133,194 L128.067,246 L38,194 L38,90 Z M38,90 L218.133,194 M218.133,90 L38,194 M38,90 L128.067,246 M218.133,90 L128.067,246" stroke="url(#ac_dk_spectralStroke)" stroke-opacity="0.28" stroke-width="8.892"/>
+    <path d="M128.067,38 L218.133,90 L218.133,194 L128.067,246 L38,194 L38,90 Z M38,90 L218.133,194 M218.133,90 L38,194 M38,90 L128.067,246 M218.133,90 L128.067,246" stroke="url(#ac_dk_spectralStroke)" stroke-opacity="0.96" stroke-width="4.6"/>
+  </g>
+
+  <!-- Centerpiece: 3-D 20-Faceted Platonic Icosahedron Crystal -->
+  <g id="ico_back_shell">
+    <polygon points="165.12,144.96 121.95,183.46 111.43,128.64" fill="#1E293B" fill-opacity="0.22"/>
+    <polygon points="111.43,128.64 147.63,91.24 165.12,144.96" fill="#1E293B" fill-opacity="0.22"/>
+    <polygon points="71.98,157.08 111.43,128.64 121.95,183.46" fill="#1E293B" fill-opacity="0.22"/>
+    <polygon points="87.08,95.85 147.63,91.24 111.43,128.64" fill="#1E293B" fill-opacity="0.22"/>
+    <polygon points="169.96,189.17 121.95,183.46 165.12,144.96" fill="#1E293B" fill-opacity="0.22"/>
+    <polygon points="87.08,95.85 111.43,128.64 71.98,157.08" fill="#1E293B" fill-opacity="0.22"/>
+    <polygon points="189.50,125.48 165.12,144.96 147.63,91.24" fill="#1E293B" fill-opacity="0.22"/>
+    <polygon points="121.95,183.46 105.55,200.40 71.98,157.08" fill="#1E293B" fill-opacity="0.22"/>
+    <polygon points="169.96,189.17 165.12,144.96 189.50,125.48" fill="#1E293B" fill-opacity="0.22"/>
+    <polygon points="169.96,189.17 105.55,200.40 121.95,183.46" fill="#1E293B" fill-opacity="0.22"/>
+    <line x1="87.08" y1="95.85" x2="111.43" y2="128.64" stroke="#94A3B8" stroke-opacity="0.34" stroke-width="1.45" stroke-dasharray="3 4" stroke-linecap="round"/>
+    <line x1="147.63" y1="91.24" x2="111.43" y2="128.64" stroke="#94A3B8" stroke-opacity="0.34" stroke-width="1.45" stroke-dasharray="3 4" stroke-linecap="round"/>
+    <line x1="147.63" y1="91.24" x2="165.12" y2="144.96" stroke="#94A3B8" stroke-opacity="0.34" stroke-width="1.45" stroke-dasharray="3 4" stroke-linecap="round"/>
+    <line x1="105.55" y1="200.40" x2="121.95" y2="183.46" stroke="#94A3B8" stroke-opacity="0.34" stroke-width="1.45" stroke-dasharray="3 4" stroke-linecap="round"/>
+    <line x1="169.96" y1="189.17" x2="121.95" y2="183.46" stroke="#94A3B8" stroke-opacity="0.34" stroke-width="1.45" stroke-dasharray="3 4" stroke-linecap="round"/>
+    <line x1="169.96" y1="189.17" x2="165.12" y2="144.96" stroke="#94A3B8" stroke-opacity="0.34" stroke-width="1.45" stroke-dasharray="3 4" stroke-linecap="round"/>
+    <line x1="121.95" y1="183.46" x2="111.43" y2="128.64" stroke="#94A3B8" stroke-opacity="0.34" stroke-width="1.45" stroke-dasharray="3 4" stroke-linecap="round"/>
+    <line x1="121.95" y1="183.46" x2="165.12" y2="144.96" stroke="#94A3B8" stroke-opacity="0.34" stroke-width="1.45" stroke-dasharray="3 4" stroke-linecap="round"/>
+    <line x1="121.95" y1="183.46" x2="71.98" y2="157.08" stroke="#94A3B8" stroke-opacity="0.34" stroke-width="1.45" stroke-dasharray="3 4" stroke-linecap="round"/>
+    <line x1="111.43" y1="128.64" x2="165.12" y2="144.96" stroke="#94A3B8" stroke-opacity="0.34" stroke-width="1.45" stroke-dasharray="3 4" stroke-linecap="round"/>
+    <line x1="111.43" y1="128.64" x2="71.98" y2="157.08" stroke="#94A3B8" stroke-opacity="0.34" stroke-width="1.45" stroke-dasharray="3 4" stroke-linecap="round"/>
+    <line x1="165.12" y1="144.96" x2="189.50" y2="125.48" stroke="#94A3B8" stroke-opacity="0.34" stroke-width="1.45" stroke-dasharray="3 4" stroke-linecap="round"/>
+  </g>
+  <g id="ico_front_facets">
+    <polygon points="87.08,95.85 135.95,88.58 147.63,91.24" fill="#38BDF8" fill-opacity="0.506"/>
+    <polygon points="87.08,95.85 71.98,157.08 78.82,138.07" fill="#38BDF8" fill-opacity="0.532"/>
+    <polygon points="87.08,95.85 71.98,157.08 78.82,138.07" fill="#FFFFFF" fill-opacity="0.047"/>
+    <polygon points="147.63,91.24 135.95,88.58 189.50,125.48" fill="#6366F1" fill-opacity="0.332"/>
+    <polygon points="78.82,138.07 71.98,157.08 105.55,200.40" fill="#F59E0B" fill-opacity="0.363"/>
+    <polygon points="169.96,189.17 189.50,125.48 151.81,161.07" fill="#6366F1" fill-opacity="0.22"/>
+    <polygon points="87.08,95.85 78.82,138.07 135.95,88.58" fill="#38BDF8" fill-opacity="0.636"/>
+    <polygon points="87.08,95.85 78.82,138.07 135.95,88.58" fill="#FFFFFF" fill-opacity="0.204"/>
+    <polygon points="169.96,189.17 151.81,161.07 105.55,200.40" fill="#D97706" fill-opacity="0.22"/>
+    <polygon points="151.81,161.07 189.50,125.48 135.95,88.58" fill="#A855F7" fill-opacity="0.369"/>
+    <polygon points="105.55,200.40 151.81,161.07 78.82,138.07" fill="#F59E0B" fill-opacity="0.383"/>
+    <polygon points="135.95,88.58 78.82,138.07 151.81,161.07" fill="#38BDF8" fill-opacity="0.568"/>
+    <polygon points="135.95,88.58 78.82,138.07 151.81,161.07" fill="#FFFFFF" fill-opacity="0.103"/>
+  </g>
+  <g id="ico_front_edges" fill="none" stroke-linecap="round">
+    <line x1="87.08" y1="95.85" x2="147.63" y2="91.24" stroke="#7DD3FC" stroke-opacity="0.94" stroke-width="2.35"/>
+    <line x1="87.08" y1="95.85" x2="135.95" y2="88.58" stroke="#7DD3FC" stroke-opacity="0.94" stroke-width="2.35"/>
+    <line x1="87.08" y1="95.85" x2="71.98" y2="157.08" stroke="#7DD3FC" stroke-opacity="0.94" stroke-width="2.35"/>
+    <line x1="87.08" y1="95.85" x2="78.82" y2="138.07" stroke="#7DD3FC" stroke-opacity="0.94" stroke-width="2.35"/>
+    <line x1="147.63" y1="91.24" x2="135.95" y2="88.58" stroke="#C084FC" stroke-opacity="0.92" stroke-width="2.35"/>
+    <line x1="147.63" y1="91.24" x2="189.50" y2="125.48" stroke="#C084FC" stroke-opacity="0.92" stroke-width="2.35"/>
+    <line x1="105.55" y1="200.40" x2="169.96" y2="189.17" stroke="#FBBF24" stroke-opacity="0.92" stroke-width="2.35"/>
+    <line x1="105.55" y1="200.40" x2="151.81" y2="161.07" stroke="#FFFFFF" stroke-opacity="0.96" stroke-width="2.75"/>
+    <line x1="105.55" y1="200.40" x2="71.98" y2="157.08" stroke="#FBBF24" stroke-opacity="0.92" stroke-width="2.35"/>
+    <line x1="105.55" y1="200.40" x2="78.82" y2="138.07" stroke="#FBBF24" stroke-opacity="0.92" stroke-width="2.35"/>
+    <line x1="169.96" y1="189.17" x2="151.81" y2="161.07" stroke="#FBBF24" stroke-opacity="0.92" stroke-width="2.35"/>
+    <line x1="169.96" y1="189.17" x2="189.50" y2="125.48" stroke="#C084FC" stroke-opacity="0.92" stroke-width="2.35"/>
+    <line x1="151.81" y1="161.07" x2="135.95" y2="88.58" stroke="#FFFFFF" stroke-opacity="0.96" stroke-width="2.75"/>
+    <line x1="151.81" y1="161.07" x2="189.50" y2="125.48" stroke="#C084FC" stroke-opacity="0.92" stroke-width="2.35"/>
+    <line x1="151.81" y1="161.07" x2="78.82" y2="138.07" stroke="#FFFFFF" stroke-opacity="0.96" stroke-width="2.75"/>
+    <line x1="135.95" y1="88.58" x2="189.50" y2="125.48" stroke="#C084FC" stroke-opacity="0.92" stroke-width="2.35"/>
+    <line x1="135.95" y1="88.58" x2="78.82" y2="138.07" stroke="#FFFFFF" stroke-opacity="0.96" stroke-width="2.75"/>
+    <line x1="71.98" y1="157.08" x2="78.82" y2="138.07" stroke="#7DD3FC" stroke-opacity="0.94" stroke-width="2.35"/>
+  </g>
+  <g id="ico_front_vertices">
+    <circle cx="105.55" cy="200.40" r="2.7" fill="#FFFFFF" fill-opacity="0.96"/>
+    <circle cx="151.81" cy="161.07" r="3.8" fill="#FFFFFF" fill-opacity="0.96"/>
+    <circle cx="135.95" cy="88.58" r="3.8" fill="#FFFFFF" fill-opacity="0.96"/>
+    <circle cx="189.50" cy="125.48" r="2.7" fill="#FFFFFF" fill-opacity="0.96"/>
+    <circle cx="78.82" cy="138.07" r="3.8" fill="#FFFFFF" fill-opacity="0.96"/>
+  </g>
+
+  <!-- Identical axiomPRISM Primary Luminous Frame & Vertex Nodes -->
+  <g id="ac_dk_primary_frame" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M128.067,38 L218.133,194 L128.067,246 L38,194 Z M128.067,38 L135.95,88.58" stroke="#7DD3FC" stroke-opacity="0.28" stroke-width="11.6"/>
+    <path d="M128.067,38 L218.133,194 L128.067,246 L38,194 Z M128.067,38 L135.95,88.58" stroke="url(#ac_dk_prismEdge)" stroke-width="6.4"/>
+    <circle cx="128.067" cy="38" r="4.368" fill="#FFFFFF" fill-opacity="0.96" stroke="none"/>
+    <circle cx="218.133" cy="194" r="4.368" fill="#FFFFFF" fill-opacity="0.96" stroke="none"/>
+    <circle cx="128.067" cy="246" r="4.368" fill="#FFFFFF" fill-opacity="0.96" stroke="none"/>
+    <circle cx="38" cy="194" r="4.368" fill="#FFFFFF" fill-opacity="0.96" stroke="none"/>
+  </g>
+  <g id="ac_wordmark">
+    <text x="256" y="184" font-family="'Segoe UI', 'Bahnschrift', 'Helvetica Neue', Arial, sans-serif" font-size="118">
+      <tspan font-style="italic" font-weight="500" fill="url(#ac_dk_axiomFill)" letter-spacing="-1">axiom</tspan><tspan font-style="normal" font-weight="800" fill="url(#ac_dk_chordFill)" letter-spacing="2">CHORD</tspan><tspan font-size="38" font-weight="600" fill="#94A3B8" dy="-54" dx="4">™</tspan>
+    </text>
+  </g>
+</svg>

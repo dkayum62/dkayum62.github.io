@@ -1,0 +1,48 @@
+name: Axiom Website Hygiene Guardrail & Pages Deployment
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: true
+
+jobs:
+  hygiene_guardrail:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify Zero IP/Client Leaks, PDF Allowlist, JSON-LD & Asset Integrity
+        run: python scripts/verify_site_hygiene.py
+
+  deploy_pages:
+    if: github.event_name != 'pull_request'
+    needs: hygiene_guardrail
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Stage static site root
+        run: |
+          if [ -f CNAME ]; then cp CNAME site/CNAME; fi
+          ls -la site site/assets site/papers
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: "site"
+      - id: deployment
+        uses: actions/deploy-pages@v4
