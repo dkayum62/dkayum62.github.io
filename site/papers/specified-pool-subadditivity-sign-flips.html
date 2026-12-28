@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="google-site-verification" content="6K46HSEErtRyM4q8Al1eQZbn399nIjyhOfwGlvn8Syk" />
+  <meta name="google-site-verification" content="Ulg_53328xIgM_qkWx0XlYUZbjeCT2Fq5sZkoaSURrQ" />
+  <link rel="canonical" href="https://donaldkayum.com/papers/specified-pool-subadditivity-sign-flips.html" />
+  <link rel="icon" type="image/png" href="../assets/axiomprism_favicon_64.png" />
+  <title>Why Specified Pool Stories Don't Add Up: Sub-Additivity, Sign Flips &amp; Two-Pillar Pay-Ups — Donald A Kayum</title>
+  <meta name="description" content="Working paper by Donald A Kayum, MA(Oxon) ACA proving why double-story Agency MBS specified pool pay-ups are strictly sub-additive (-7.9/32 to -28.7/32), why stories invert sign across par, and why loan-size barbells trigger a hidden UPB-weighting trap." />
+
+  <!-- Google Scholar / Highwire Press Indexing Metadata -->
+  <meta name="citation_title" content="Why Specified Pool Stories Don't Add Up: Double-Story Sub-Additivity, Cross-Coupon Sign Flips, and Two-Pillar Pay-Up Decomposition" />
+  <meta name="citation_author" content="Kayum, Donald A" />
+  <meta name="citation_publication_date" content="2026/12/28" />
+  <meta name="citation_online_date" content="2026/12/28" />
+  <meta name="citation_technical_report_institution" content="Independent Quantitative Research, London" />
+  <meta name="citation_language" content="en" />
+  <meta name="citation_pdf_url" content="https://donaldkayum.com/papers/Kayum_2026_Specified_Pool_Subadditivity_and_Sign_Flips.pdf" />
+  <meta name="citation_abstract_html_url" content="https://donaldkayum.com/papers/specified-pool-subadditivity-sign-flips.html" />
+  <meta name="citation_keywords" content="Agency MBS; Specified Pools; Pay-Ups; Sub-Additivity; Cross-Coupon Sign Flip; Loan-Size Barbell; Servicer Prepayment Spread; Two-Pillar Decomposition; TBA Cheapest-to-Deliver" />
+
+  <!-- OpenGraph & Twitter Cards -->
+  <meta property="og:title" content="Why Specified Pool Stories Don't Add Up: Sub-Additivity, Cross-Coupon Sign Flips &amp; Two-Pillar Pay-Ups" />
+  <meta property="og:description" content="Proves double-story sub-additivity (-7.9/32 to -28.7/32; $214k desk overpayment trap), par sign flips (+64/32 to -5.5/32 on LLB), 42/32 servicer spreads, and the UPB-weighting barbell identity." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://donaldkayum.com/papers/specified-pool-subadditivity-sign-flips.html" />
+  <meta property="og:image" content="https://donaldkayum.com/assets/showcase_v200_platform_benchmarks.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="stylesheet" href="../css/site.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "Why Specified Pool Stories Don't Add Up: Double-Story Sub-Additivity, Cross-Coupon Sign Flips, and Two-Pillar Pay-Up Decomposition",
+    "author": {
+      "@type": "Person",
+      "name": "Donald A Kayum",
+      "alternateName": ["Donald Kayum", "Don Kayum"],
+      "honorificSuffix": "MA(Oxon) ACA",
+      "sameAs": [
+        "https://www.linkedin.com/in/donald-kayum-3bb85a83/",
+        "https://amazon.com/author/donaldkayum",
+        "https://amazon.co.uk/~/e/B0HVT9F2Y4",
+        "https://donaldkayum.com/",
+        "https://github.com/dkayum62"
+      ]
+    },
+    "datePublished": "2026-12-28",
+    "inLanguage": "en",
+    "keywords": ["Agency MBS", "Specified Pools", "Pay-Ups", "Sub-Additivity", "Cross-Coupon Sign Flip", "Loan-Size Barbell", "Servicer Spread", "Two-Pillar Decomposition"],
+    "url": "https://donaldkayum.com/papers/specified-pool-subadditivity-sign-flips.html",
+    "encoding": {
+      "@type": "MediaObject",
+      "encodingFormat": "application/pdf",
+      "contentUrl": "https://donaldkayum.com/papers/Kayum_2026_Specified_Pool_Subadditivity_and_Sign_Flips.pdf"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Donald A Kayum, MA(Oxon) ACA"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <nav class="site-nav" aria-label="Main Navigation">
+    <div class="nav-inner">
+      <a class="nav-brand" href="../index.html">
+        <img src="../assets/axiomprism_favicon_64.png" alt="Donald A Kayum emblem" />
+        <span>Donald A Kayum</span>
+        <span class="nav-brand-sub">MA(Oxon) ACA</span>
+      </a>
+      <div class="nav-menu">
+        <a href="../index.html">Overview</a>
+        <a href="../advisory.html">Experience &amp; Advisory</a>
+        <a href="../research.html" class="active">Education &amp; Research</a>
+        <a href="../platforms.html">Glass-Box Systems</a>
+        <a href="../advisory.html#contact" class="nav-btn">Start a Conversation</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero compact">
+    <div class="container">
+      <div class="eyebrow">Donald A Kayum, MA(Oxon) ACA &middot; Working Paper &middot; December 2026</div>
+      <h1>Why Specified Pool Stories Don't Add Up: Double-Story Sub-Additivity, Cross-Coupon Sign Flips, and Two-Pillar Pay-Up Decomposition</h1>
+      <p class="hero-lead">
+        <strong>Donald A Kayum, MA(Oxon) ACA</strong> &middot; 6 Pages &middot; JEL: <code>G12</code>, <code>G13</code>, <code>G14</code>, <code>G21</code>, <code>R31</code>
+      </p>
+      <div class="btn-row">
+        <a class="btn btn-gold" href="Kayum_2026_Specified_Pool_Subadditivity_and_Sign_Flips.pdf" download>Download Full PDF (6 pp.)</a>
+        <a class="btn btn-outline-light" href="Kayum_2026_Specified_Pool_Subadditivity_and_Sign_Flips.pdf" target="_blank" rel="noopener">Open PDF in Browser</a>
+        <a class="btn btn-outline-light" href="../research.html">&larr; All Education &amp; Research</a>
+      </div>
+    </div>
+  </header>
+
+  <section>
+    <div class="container">
+      <div class="paper-highlights" style="margin-top:0;">
+        <div class="paper-hl-item">Double-Story Sub-Additivity: &minus;7.9/32 to &minus;28.7/32 ($214k Desk Trap)</div>
+        <div class="paper-hl-item">Par Sign Flips: LLB +64.0/32 &rarr; &minus;5.5/32 &middot; High-VA &minus;34.0/32 &rarr; +6.5/32</div>
+        <div class="paper-hl-item">Two-Pillar Gaps: 42.0/32 Servicer Spread &amp; &minus;38.1/32 Low-FICO Discount</div>
+        <div class="paper-hl-item">Barbell Identity: $150k AOLS Trades Like $220.2k (&minus;12.7/32 Erosion)</div>
+      </div>
+
+      <article class="card" style="margin-top:1.4rem;">
+        <h2>Abstract</h2>
+        <p>
+          Specified-pool pay-up sheets are the daily currency of the U.S. Agency Mortgage-Backed Securities (MBS) market, yet three widespread desk heuristics&mdash;summing standalone pay-ups on double-story pools, treating call protection as an unconditionally positive asset across coupons, and screening loan-balance stories by headline Average Original Loan Size (AOLS)&mdash;systematically destroy trading P&amp;L.
+        </p>
+        <p>
+          We prove from first principles why specified pool stories are strictly sub-additive: although premium bond prices are convex in prepayment speed (P&Prime;(s) &gt; 0), two structural ceilings&mdash;the irreducible housing-turnover floor (c<sub>0</sub> &approx; 6% CPR) and shared behavioral refinancing barriers&mdash;overwhelm duration convexity. Across seven institutional FNMA 30Y 6.0% combinations, double-story penalties span &minus;7.9/32 (LLB + Seasoned) to &minus;28.7/32 (LLB + Low FICO), exposing a &minus;19.4/32 trap on LLB + NY Only where paying a street ask of +52/32 on $50M inflicts an instant $214,063 Day-0 mark-to-market loss. Second, we prove the Cross-Coupon Sign Flip Theorem (&part;P/&part;CPR &prop; 100 &minus; P): LLB &le; $85k flips from +64.0/32 at 6.5% to &minus;5.5/32 at 3.0%, while GNMA II High-VA flips from &minus;34.0/32 to +6.5/32. Third, decomposing FNMA 6.0% pay-ups into Pillar 1 (intrinsic call value) and Pillar 2 (habitat/liquidity OAS gap) uncovers a 42.0/32 servicer spread (Depository +22.8/32 vs. Fintech &minus;19.2/32) and a &minus;38.1/32 Pillar 2 discount on Low FICO. Finally, we prove the exact UPB-Weighting Barbell Identity L&#772;<sub>UPB</sub> = AOLS &middot; (1 + CV<sub>L</sub>&sup2;), showing why a count-averaged $150k barbell (65% $75k + 35% $290k) secretly behaves like a $220.2k pool and erodes pay-up by &minus;12.7/32.
+        </p>
+
+        <div class="paper-figures-grid">
+          <figure>
+            <img src="../assets/paper3_fig1_cross_coupon_sign_flip.svg" alt="Figure 1: Cross-Coupon Specified Pool Pay-Up Sign Inversion across 3.0% to 6.5% and Analytical Speed Sensitivity across Par" />
+            <figcaption><strong>Figure 1:</strong> Complete cross-coupon sign inversion across 3.0%&ndash;6.5% (LLB, NY Only, GNMA II High-VA) driven by &part;P/&part;CPR reversing sign across par.</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/paper3_fig2_double_story_subadditivity.svg" alt="Figure 2: S-Curve Call-Protection Overlap and Empirical Double-Story Sub-Additivity Penalties across Seven FNMA 6.0% Pairs" />
+            <figcaption><strong>Figure 2:</strong> Why S-curve call protection cannot add linearly above the 6% turnover floor, and empirical sub-additivity penalties (&minus;7.9/32 to &minus;28.7/32).</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/paper3_fig3_two_pillar_and_barbell.svg" alt="Figure 3: Two-Pillar Pay-Up Decomposition on FNMA 6.0% and Loan-Size Barbell UPB-Weighting Trap" />
+            <figcaption><strong>Figure 3:</strong> Two-Pillar pay-up decomposition (42/32 servicer spread, &minus;38.1/32 Low-FICO discount) and the $150k AOLS vs. $220.2k UPB-weighted barbell trap.</figcaption>
+          </figure>
+        </div>
+
+        <div class="story-cta-box" style="margin-top:1.5rem;">
+          <strong>Go Deeper Into the Glass Box:</strong> Every empirical pay-up matrix, loan-level quadrature derivation, and trading checklist in this working paper is drawn from <em>Agency MBS: Convexity on the Desk</em> (Vol. II, Ch. 4) and <em>Agency MBS</em> Volume I (Ch. 7&ndash;11), taught in our live trading-desk workshops, and executed loan-by-loan inside <strong>axiomPRISM&#8482; 2.0.0</strong>.
+          <div class="btn-row" style="margin-top:0.75rem;">
+            <a class="btn btn-gold btn-sm" href="../advisory.html#books">Explore Volumes I &amp; II</a>
+            <a class="btn btn-navy btn-sm" href="../advisory.html?track=Executive%20Education%20%26%20Desk%20Workshops#contact">Discuss a Desk Workshop</a>
+            <a class="btn btn-outline-dark btn-sm" href="../platforms.html#prism">See axiomPRISM&#8482; Live</a>
+          </div>
+        </div>
+
+        <h3 style="margin-top:1.5rem;">Citation (BibTeX &amp; APA)</h3>
+        <pre class="cite-box">@unpublished{kayum2026specpools,
+  author = {Kayum, Donald A},
+  title  = {Why Specified Pool Stories Don't Add Up: Double-Story Sub-Additivity, Cross-Coupon Sign Flips, and Two-Pillar Pay-Up Decomposition},
+  year   = {2026},
+  month  = {December},
+  url    = {https://donaldkayum.com/papers/specified-pool-subadditivity-sign-flips.html},
+  note   = {Working Paper, Independent Quantitative Research, London}
+}</pre>
+        <p style="font-size:0.9rem;color:var(--ink-muted);">
+          <strong>APA:</strong> Kayum, D. A. (2026, December). <em>Why specified pool stories don't add up: Double-story sub-additivity, cross-coupon sign flips, and two-pillar pay-up decomposition</em> [Working paper]. Independent Quantitative Research, London. https://donaldkayum.com/papers/specified-pool-subadditivity-sign-flips.html
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><strong>&copy; 2026 Donald A Kayum, MA(Oxon) ACA</strong> &middot; Advisory, Education &amp; Glass-Box Infrastructure &middot; London</div>
+      <div class="footer-links">
+        <a href="../index.html">Overview</a>
+        <a href="../advisory.html">Experience &amp; Advisory</a>
+        <a href="../research.html">Education &amp; Research</a>
+        <a href="../platforms.html">Glass-Box Systems</a>
+        <a href="https://amazon.com/author/donaldkayum" target="_blank" rel="noopener me">Amazon Author</a>
+        <a href="../advisory.html#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

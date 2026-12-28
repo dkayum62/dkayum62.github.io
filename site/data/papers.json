@@ -1,12 +1,88 @@
 {
   "schema_version": "1.0",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "papers": [
+    {
+      "id": "kayum-2026-entropic-mrva-four-bucket-oas",
+      "status": "published",
+      "statusLabel": "Working Paper · Full PDF",
+      "category": "Agency MBS & Model Risk",
+      "date": "December 2026",
+      "pages": 7,
+      "title": "Beyond Point Estimates: Skew-Aware Entropic Model Risk Reserves (MRVA) and Four-Bucket OAS Attribution for Agency MBS",
+      "authors": "Donald A Kayum, MA(Oxon) ACA",
+      "venue": "Working Paper (SSRN / Journal of Fixed Income Submission Track)",
+      "jel": ["G12", "G13", "G21", "G28", "C11"],
+      "tags": ["Agency MBS", "MRVA", "Entropic Risk Measure", "Four-Bucket OAS", "Unscented Transform", "Prudent Valuation", "BWIC Shading", "SR 11-7"],
+      "pdf": "papers/Kayum_2026_Entropic_MRVA_and_Four_Bucket_OAS.pdf",
+      "pageUrl": "papers/entropic-mrva-four-bucket-oas.html",
+      "ssrnUrl": "",
+      "summary": "Constructs a skew-aware Entropic Model-Risk Valuation Adjustment (MRVA) evaluated in 7 deterministic calls (71.4x faster than MC), uncovers opposing coupon-stack skewness (+11.3% reserve uplift on 3.0% discounts vs. -14.6% relief on 6.5% premiums), cures the deep-premium OASD zero-crossing blow-up, and demonstrates Four-Bucket OAS attribution with dynamic BWIC shading.",
+      "abstract": "Institutional Agency Mortgage-Backed Securities (MBS) trading desks and bank treasuries routinely summarize valuation with a single plug-in Option-Adjusted Spread (OAS) and plug-in Option-Adjusted Duration (OAD). That convention collapses four economically distinct objects—physical carry, stochastic prepayment volatility risk, epistemic parameter uncertainty, and habitat liquidity—into one unverified scalar, while silently ignoring Jensen's inequality and posterior price skewness under prepayment model error. We construct a skew-aware, regulator-ready Entropic Model-Risk Valuation Adjustment (MRVA) evaluated in 7 deterministic calls via a positive-weight Unscented Transform (alpha = 1, kappa = 1), proving why standard scaled Unscented weights (w_0 = -9999) violate exponential certainty-equivalent convexity whereas strictly positive weights guarantee MRVA >= 0 at a 71.4x speedup over 500-draw posterior Monte Carlo. Across the UMBS 30Y coupon stack, deep-discount 3.0% pass-throughs exhibit negative extension skewness (-0.367), requiring +11.3% more reserve than naive Gaussian variance, whereas 6.5% premium coupons exhibit positive skewness (+0.756) truncated by the par-100 refinancing floor (-14.6% relief). On a 5.5% Trust IO strip without a par floor, epistemic parameter dispersion generates a -0.4914-point negative Prepayment Jensen Gap and -31.19 +/- 8.75 years of duration uncertainty. We further prove why joint mortgage-rate OAS duration collapses near zero on high-velocity deep-premium pools (0.65y at 7.0%), exploding unguarded spread-space reserves from 20.66 to 38.02 bp unless stabilized by an |OASD| < 0.75y discount-only fallback, and demonstrate an orthogonal Four-Bucket OAS attribution (66.9 +/- 5.8 bp) with dynamic MRVA-scaled afternoon BWIC bid shading (-0.35/32 to -2.35/32).",
+      "highlights": [
+        "Opposing Skewness: +11.3% Reserve Uplift (3.0%) vs. -14.6% Relief (6.5%)",
+        "Positive-Weight UT-7: Exact MRVA >= 0 at 71.4x Speedup Over MC-500",
+        "5.5% Trust IO Strip: -0.491 pt Jensen Gap & -31.19 +/- 8.75y OAD Band",
+        "Four-Bucket OAS (66.9 +/- 5.8 bp) & Dynamic BWIC Shading (-0.35 to -2.35/32)"
+      ],
+      "figures": [
+        {
+          "src": "assets/paper2_fig1_entropic_mrva_stack.svg",
+          "caption": "Figure 1: Opposing posterior skewness regimes (3.0% discount left tail vs. 6.5% par floor), Entropic vs. Gaussian reserve deviation, and UT-7 epistemic OAD bands."
+        },
+        {
+          "src": "assets/paper2_fig2_four_bucket_oas_bwic.svg",
+          "caption": "Figure 2: Orthogonal Four-Bucket OAS attribution on GNMA II 5.50% (66.9 +/- 5.8 bp) and dynamic MRVA-scaled afternoon BWIC shading vs. flat -0.50/32 rules."
+        }
+      ],
+      "bibtex": "@unpublished{kayum2026mrva,\n  author = {Kayum, Donald A},\n  title  = {Beyond Point Estimates: Skew-Aware Entropic Model Risk Reserves (MRVA) and Four-Bucket OAS Attribution for Agency MBS},\n  year   = {2026},\n  month  = {December},\n  url    = {https://donaldkayum.com/papers/entropic-mrva-four-bucket-oas.html},\n  note   = {Working Paper, Independent Quantitative Research, London}\n}",
+      "apa": "Kayum, D. A. (2026, December). Beyond point estimates: Skew-aware entropic model risk reserves (MRVA) and four-bucket OAS attribution for Agency MBS [Working paper]. Independent Quantitative Research, London. https://donaldkayum.com/papers/entropic-mrva-four-bucket-oas.html"
+    },
+    {
+      "id": "kayum-2026-specified-pool-subadditivity-sign-flips",
+      "status": "published",
+      "statusLabel": "Working Paper · Full PDF",
+      "category": "Agency MBS Trading & Microstructure",
+      "date": "December 2026",
+      "pages": 6,
+      "title": "Why Specified Pool Stories Don't Add Up: Double-Story Sub-Additivity, Cross-Coupon Sign Flips, and Two-Pillar Pay-Up Decomposition",
+      "authors": "Donald A Kayum, MA(Oxon) ACA",
+      "venue": "Working Paper (SSRN / Journal of Fixed Income Submission Track)",
+      "jel": ["G12", "G13", "G14", "G21", "R31"],
+      "tags": ["Agency MBS", "Specified Pools", "Pay-Ups", "Sub-Additivity", "Cross-Coupon Sign Flip", "Loan-Size Barbell", "Servicer Spread", "Two-Pillar Decomposition"],
+      "pdf": "papers/Kayum_2026_Specified_Pool_Subadditivity_and_Sign_Flips.pdf",
+      "pageUrl": "papers/specified-pool-subadditivity-sign-flips.html",
+      "ssrnUrl": "",
+      "summary": "Proves from first principles why double-story Agency MBS specified pools are strictly sub-additive (-7.9/32 to -28.7/32; $214k desk overpayment trap), why every story inverts sign across par (LLB +64/32 to -5.5/32; High-VA -34/32 to +6.5/32), exposes a 42/32 servicer spread, and proves the UPB-weighting loan-size barbell identity.",
+      "abstract": "Specified-pool pay-up sheets are the daily currency of the U.S. Agency Mortgage-Backed Securities (MBS) market, yet three widespread desk heuristics—summing standalone pay-ups on double-story pools, treating call protection as an unconditionally positive asset across coupons, and screening loan-balance stories by headline Average Original Loan Size (AOLS)—systematically destroy trading P&L. We prove from first principles why specified pool stories are strictly sub-additive: although premium bond prices are convex in prepayment speed (P''(s) > 0), two structural ceilings—the irreducible housing-turnover floor (c_0 approx 6% CPR) and shared behavioral refinancing barriers—overwhelm duration convexity. Across seven institutional FNMA 30Y 6.0% combinations, double-story penalties span -7.9/32 (LLB + Seasoned) to -28.7/32 (LLB + Low FICO), exposing a -19.4/32 trap on LLB + NY Only where paying a street ask of +52/32 on $50M inflicts an instant $214,063 Day-0 mark-to-market loss. Second, we prove the Cross-Coupon Sign Flip Theorem (dP/dCPR proportional to 100 - P): LLB <= $85k flips from +64.0/32 at 6.5% to -5.5/32 at 3.0%, while high-velocity GNMA II High-VA flips from -34.0/32 to +6.5/32. Third, decomposing FNMA 6.0% market pay-ups into Pillar 1 (intrinsic call protection at TBA OAS) and Pillar 2 (habitat/liquidity OAS gap) uncovers a 42.0/32 servicer spread (Depository +22.8/32 vs. Fintech -19.2/32) and a -38.1/32 Pillar 2 discount on Low FICO. Finally, we prove the exact UPB-Weighting Barbell Identity L_UPB = AOLS * (1 + CV_L^2), showing why a count-averaged $150k barbell (65% $75k + 35% $290k) secretly behaves like a $220.2k pool and erodes pay-up by -12.7/32.",
+      "highlights": [
+        "Double-Story Sub-Additivity: -7.9/32 to -28.7/32 ($214k Desk Trap)",
+        "Par Sign Flips: LLB +64.0/32 -> -5.5/32 · High-VA -34.0/32 -> +6.5/32",
+        "Two-Pillar Gaps: 42.0/32 Servicer Spread & -38.1/32 Low-FICO Discount",
+        "Barbell Identity: $150k AOLS Trades Like $220.2k (-12.7/32 Erosion)"
+      ],
+      "figures": [
+        {
+          "src": "assets/paper3_fig1_cross_coupon_sign_flip.svg",
+          "caption": "Figure 1: Cross-coupon specified pool sign inversion across 3.0% to 6.5% and analytical speed sensitivity crossing zero around par."
+        },
+        {
+          "src": "assets/paper3_fig2_double_story_subadditivity.svg",
+          "caption": "Figure 2: S-curve call-protection overlap above the 6% turnover floor and empirical double-story sub-additivity penalties (-7.9/32 to -28.7/32)."
+        },
+        {
+          "src": "assets/paper3_fig3_two_pillar_and_barbell.svg",
+          "caption": "Figure 3: Two-Pillar pay-up decomposition on FNMA 6.0% and the $150k AOLS vs. $220.2k UPB-weighted loan-size barbell trap."
+        }
+      ],
+      "bibtex": "@unpublished{kayum2026specpools,\n  author = {Kayum, Donald A},\n  title  = {Why Specified Pool Stories Don't Add Up: Double-Story Sub-Additivity, Cross-Coupon Sign Flips, and Two-Pillar Pay-Up Decomposition},\n  year   = {2026},\n  month  = {December},\n  url    = {https://donaldkayum.com/papers/specified-pool-subadditivity-sign-flips.html},\n  note   = {Working Paper, Independent Quantitative Research, London}\n}",
+      "apa": "Kayum, D. A. (2026, December). Why specified pool stories don't add up: Double-story sub-additivity, cross-coupon sign flips, and two-pillar pay-up decomposition [Working paper]. Independent Quantitative Research, London. https://donaldkayum.com/papers/specified-pool-subadditivity-sign-flips.html"
+    },
     {
       "id": "kayum-2026-smoothness-frtb-mar32",
       "status": "published",
       "statusLabel": "Working Paper · Full PDF",
-      "category": "Agency MBS & FRTB",
+      "category": "Agency MBS & Model Risk",
       "date": "November 2026",
       "pages": 7,
       "title": "Smoothness Matters More Than Fit: Why Unconstrained Tree Models Corrupt Agency MBS Convexity and Fail FRTB MAR32 P&L Attribution",
@@ -35,8 +111,8 @@
           "caption": "Figure 2: 250-day Basel FRTB MAR32 Profit & Loss Attribution (Spearman & Kolmogorov-Smirnov zones) across estimators."
         }
       ],
-      "bibtex": "@unpublished{kayum2026smoothness,\n  author = {Kayum, Donald A},\n  title  = {Smoothness Matters More Than Fit: Why Unconstrained Tree Models Corrupt Agency MBS Convexity and Fail FRTB MAR32 P\\&L Attribution},\n  year   = {2026},\n  month  = {November},\n  note   = {Working Paper, Independent Quantitative Research, London}\n}",
-      "apa": "Kayum, D. A. (2026, November). Smoothness matters more than fit: Why unconstrained tree models corrupt Agency MBS convexity and fail FRTB MAR32 P&L attribution [Working paper]. Independent Quantitative Research, London."
+      "bibtex": "@unpublished{kayum2026smoothness,\n  author = {Kayum, Donald A},\n  title  = {Smoothness Matters More Than Fit: Why Unconstrained Tree Models Corrupt Agency MBS Convexity and Fail FRTB MAR32 P\\&L Attribution},\n  year   = {2026},\n  month  = {November},\n  url    = {https://donaldkayum.com/papers/smoothness-frtb-mar32.html},\n  note   = {Working Paper, Independent Quantitative Research, London}\n}",
+      "apa": "Kayum, D. A. (2026, November). Smoothness matters more than fit: Why unconstrained tree models corrupt Agency MBS convexity and fail FRTB MAR32 P&L attribution [Working paper]. Independent Quantitative Research, London. https://donaldkayum.com/papers/smoothness-frtb-mar32.html"
     },
     {
       "id": "kayum-2027-sabr-pde-rfr-caplets",

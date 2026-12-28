@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="google-site-verification" content="6K46HSEErtRyM4q8Al1eQZbn399nIjyhOfwGlvn8Syk" />
+  <meta name="google-site-verification" content="Ulg_53328xIgM_qkWx0XlYUZbjeCT2Fq5sZkoaSURrQ" />
+  <link rel="canonical" href="https://donaldkayum.com/papers/entropic-mrva-four-bucket-oas.html" />
+  <link rel="icon" type="image/png" href="../assets/axiomprism_favicon_64.png" />
+  <title>Beyond Point Estimates: Skew-Aware Entropic MRVA &amp; Four-Bucket OAS Attribution — Donald A Kayum</title>
+  <meta name="description" content="Working paper by Donald A Kayum, MA(Oxon) ACA constructing a skew-aware Entropic Model-Risk Valuation Adjustment (MRVA) via 7-point positive-weight Unscented Quadrature, proving the deep-premium OASD fallback guard, and deriving orthogonal Four-Bucket OAS attribution and dynamic BWIC shading." />
+
+  <!-- Google Scholar / Highwire Press Indexing Metadata -->
+  <meta name="citation_title" content="Beyond Point Estimates: Skew-Aware Entropic Model Risk Reserves (MRVA) and Four-Bucket OAS Attribution for Agency MBS" />
+  <meta name="citation_author" content="Kayum, Donald A" />
+  <meta name="citation_publication_date" content="2026/12/28" />
+  <meta name="citation_online_date" content="2026/12/28" />
+  <meta name="citation_technical_report_institution" content="Independent Quantitative Research, London" />
+  <meta name="citation_language" content="en" />
+  <meta name="citation_pdf_url" content="https://donaldkayum.com/papers/Kayum_2026_Entropic_MRVA_and_Four_Bucket_OAS.pdf" />
+  <meta name="citation_abstract_html_url" content="https://donaldkayum.com/papers/entropic-mrva-four-bucket-oas.html" />
+  <meta name="citation_keywords" content="Agency MBS; Model-Risk Valuation Adjustment; MRVA; Entropic Risk Measure; Four-Bucket OAS; Unscented Transform; Prudent Valuation; AVA; SR 11-7; PRA SS1/23; BWIC Shading" />
+
+  <!-- OpenGraph & Twitter Cards -->
+  <meta property="og:title" content="Beyond Point Estimates: Skew-Aware Entropic MRVA &amp; Four-Bucket OAS Attribution for Agency MBS" />
+  <meta property="og:description" content="Reveals opposing epistemic skewness across the Agency MBS stack (+11.3% reserve uplift on 3.0% discounts vs. -14.6% relief on 6.5% premiums), 71.4x faster positive-weight UT-7, deep-premium OASD guards, and Four-Bucket OAS." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://donaldkayum.com/papers/entropic-mrva-four-bucket-oas.html" />
+  <meta property="og:image" content="https://donaldkayum.com/assets/showcase_v200_platform_benchmarks.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="stylesheet" href="../css/site.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "Beyond Point Estimates: Skew-Aware Entropic Model Risk Reserves (MRVA) and Four-Bucket OAS Attribution for Agency MBS",
+    "author": {
+      "@type": "Person",
+      "name": "Donald A Kayum",
+      "alternateName": ["Donald Kayum", "Don Kayum"],
+      "honorificSuffix": "MA(Oxon) ACA",
+      "sameAs": [
+        "https://www.linkedin.com/in/donald-kayum-3bb85a83/",
+        "https://amazon.com/author/donaldkayum",
+        "https://amazon.co.uk/~/e/B0HVT9F2Y4",
+        "https://donaldkayum.com/",
+        "https://github.com/dkayum62"
+      ]
+    },
+    "datePublished": "2026-12-28",
+    "inLanguage": "en",
+    "keywords": ["Agency MBS", "MRVA", "Entropic Risk Measure", "Four-Bucket OAS", "Unscented Transform", "Prudent Valuation", "SR 11-7", "PRA SS1/23", "BWIC Shading"],
+    "url": "https://donaldkayum.com/papers/entropic-mrva-four-bucket-oas.html",
+    "encoding": {
+      "@type": "MediaObject",
+      "encodingFormat": "application/pdf",
+      "contentUrl": "https://donaldkayum.com/papers/Kayum_2026_Entropic_MRVA_and_Four_Bucket_OAS.pdf"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Donald A Kayum, MA(Oxon) ACA"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <nav class="site-nav" aria-label="Main Navigation">
+    <div class="nav-inner">
+      <a class="nav-brand" href="../index.html">
+        <img src="../assets/axiomprism_favicon_64.png" alt="Donald A Kayum emblem" />
+        <span>Donald A Kayum</span>
+        <span class="nav-brand-sub">MA(Oxon) ACA</span>
+      </a>
+      <div class="nav-menu">
+        <a href="../index.html">Overview</a>
+        <a href="../advisory.html">Experience &amp; Advisory</a>
+        <a href="../research.html" class="active">Education &amp; Research</a>
+        <a href="../platforms.html">Glass-Box Systems</a>
+        <a href="../advisory.html#contact" class="nav-btn">Start a Conversation</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero compact">
+    <div class="container">
+      <div class="eyebrow">Donald A Kayum, MA(Oxon) ACA &middot; Working Paper &middot; December 2026</div>
+      <h1>Beyond Point Estimates: Skew-Aware Entropic Model Risk Reserves (MRVA) and Four-Bucket OAS Attribution for Agency MBS</h1>
+      <p class="hero-lead">
+        <strong>Donald A Kayum, MA(Oxon) ACA</strong> &middot; 7 Pages &middot; JEL: <code>G12</code>, <code>G13</code>, <code>G21</code>, <code>G28</code>, <code>C11</code>
+      </p>
+      <div class="btn-row">
+        <a class="btn btn-gold" href="Kayum_2026_Entropic_MRVA_and_Four_Bucket_OAS.pdf" download>Download Full PDF (7 pp.)</a>
+        <a class="btn btn-outline-light" href="Kayum_2026_Entropic_MRVA_and_Four_Bucket_OAS.pdf" target="_blank" rel="noopener">Open PDF in Browser</a>
+        <a class="btn btn-outline-light" href="../research.html">&larr; All Education &amp; Research</a>
+      </div>
+    </div>
+  </header>
+
+  <section>
+    <div class="container">
+      <div class="paper-highlights" style="margin-top:0;">
+        <div class="paper-hl-item">Opposing Skewness: +11.3% Reserve Uplift (3.0%) vs. &minus;14.6% Relief (6.5%)</div>
+        <div class="paper-hl-item">Positive-Weight UT-7: Exact MRVA &ge; 0 at 71.4&times; Speedup Over MC-500</div>
+        <div class="paper-hl-item">5.5% Trust IO Strip: &minus;0.491 pt Jensen Gap &amp; &minus;31.19 &plusmn; 8.75y OAD Band</div>
+        <div class="paper-hl-item">Four-Bucket OAS (66.9 &plusmn; 5.8 bp) &amp; Dynamic BWIC Shading (&minus;0.35 to &minus;2.35/32)</div>
+      </div>
+
+      <article class="card" style="margin-top:1.4rem;">
+        <h2>Abstract</h2>
+        <p>
+          Institutional Agency Mortgage-Backed Securities (MBS) trading desks and bank treasuries routinely summarize valuation with a single plug-in Option-Adjusted Spread (OAS) and plug-in Option-Adjusted Duration (OAD). That convention collapses four economically distinct objects&mdash;physical carry, stochastic prepayment volatility risk, epistemic parameter uncertainty, and habitat liquidity&mdash;into one unverified scalar, while silently ignoring Jensen's inequality and posterior price skewness under prepayment model error.
+        </p>
+        <p>
+          We construct a skew-aware, regulator-ready Entropic Model-Risk Valuation Adjustment (MRVA) evaluated in 7 deterministic calls via a positive-weight Unscented Transform (&alpha; = 1, &kappa; = 1), proving why standard scaled Unscented weights (w<sub>0</sub> = &minus;9999) violate exponential certainty-equivalent convexity whereas strictly positive weights guarantee MRVA<sub>&gamma;</sub> &ge; 0 at a 71.4&times; speedup over 500-draw posterior Monte Carlo. Across the UMBS 30Y coupon stack, deep-discount 3.0% pass-throughs exhibit negative extension skewness (&minus;0.367), requiring +11.3% more reserve than naive Gaussian variance (&frac12;&gamma;&sigma;&sup2;), whereas 6.5% premium coupons exhibit positive skewness (+0.756) truncated by the par-100 refinancing floor (&minus;14.6% relief). On a 5.5% Trust IO strip without a par floor, epistemic dispersion creates a &minus;0.4914-point negative Prepayment Jensen Gap and &minus;31.19 &plusmn; 8.75 years of duration uncertainty. We further prove why joint mortgage-rate OAS duration collapses near zero on high-velocity deep-premium pools (0.65y at 7.0%), exploding unguarded spread-space reserves from 20.66 to 38.02 bp unless stabilized by an |OASD| &lt; 0.75y discount-only fallback, and demonstrate an orthogonal Four-Bucket OAS waterfall (66.9 &plusmn; 5.8 bp) with dynamic MRVA-scaled afternoon BWIC bid shading (&minus;0.35/32 to &minus;2.35/32).
+        </p>
+
+        <div class="paper-figures-grid">
+          <figure>
+            <img src="../assets/paper2_fig1_entropic_mrva_stack.svg" alt="Figure 1: Opposing Epistemic Skewness Regimes, Entropic vs. Gaussian Reserve Gap, and Epistemic OAD Bands across UMBS 30Y coupons" />
+            <figcaption><strong>Figure 1:</strong> Opposing posterior skewness (3.0% discount left tail vs. 6.5% par-100 floor), Entropic vs. Gaussian reserve deviation, and UT-7 epistemic OAD bands.</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/paper2_fig2_four_bucket_oas_bwic.svg" alt="Figure 2: Orthogonal Four-Bucket OAS Waterfall on GNMA II 5.50% and Dynamic MRVA-Scaled Afternoon BWIC Bid Shading" />
+            <figcaption><strong>Figure 2:</strong> Orthogonal Four-Bucket OAS attribution (GNMA II 5.50%, 66.9 &plusmn; 5.8 bp) and dynamic MRVA-scaled afternoon BWIC shading vs. flat &minus;0.50/32 rules.</figcaption>
+          </figure>
+        </div>
+
+        <div class="story-cta-box" style="margin-top:1.5rem;">
+          <strong>Go Deeper Into the Glass Box:</strong> The full five-layer uncertainty engine, coupled CIR stochastic prepayment volatility, and Prudent Valuation (`AVA`) playbooks behind this paper are developed across <em>Agency MBS</em> Volume I (Ch. 18&ndash;19 &amp; 24) and Volume II (Ch. 6&ndash;7 &amp; 13), taught in our institutional MRM/desk workshops, and run live inside <strong>axiomPRISM&#8482; 2.0.0</strong>.
+          <div class="btn-row" style="margin-top:0.75rem;">
+            <a class="btn btn-gold btn-sm" href="../advisory.html#books">Explore Volumes I &amp; II</a>
+            <a class="btn btn-navy btn-sm" href="../advisory.html?track=Executive%20Education%20%26%20Desk%20Workshops#contact">Discuss a Workshop or MRM Review</a>
+            <a class="btn btn-outline-dark btn-sm" href="../platforms.html#prism">See axiomPRISM&#8482; Live</a>
+          </div>
+        </div>
+
+        <h3 style="margin-top:1.5rem;">Citation (BibTeX &amp; APA)</h3>
+        <pre class="cite-box">@unpublished{kayum2026mrva,
+  author = {Kayum, Donald A},
+  title  = {Beyond Point Estimates: Skew-Aware Entropic Model Risk Reserves (MRVA) and Four-Bucket OAS Attribution for Agency MBS},
+  year   = {2026},
+  month  = {December},
+  url    = {https://donaldkayum.com/papers/entropic-mrva-four-bucket-oas.html},
+  note   = {Working Paper, Independent Quantitative Research, London}
+}</pre>
+        <p style="font-size:0.9rem;color:var(--ink-muted);">
+          <strong>APA:</strong> Kayum, D. A. (2026, December). <em>Beyond point estimates: Skew-aware entropic model risk reserves (MRVA) and four-bucket OAS attribution for Agency MBS</em> [Working paper]. Independent Quantitative Research, London. https://donaldkayum.com/papers/entropic-mrva-four-bucket-oas.html
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><strong>&copy; 2026 Donald A Kayum, MA(Oxon) ACA</strong> &middot; Advisory, Education &amp; Glass-Box Infrastructure &middot; London</div>
+      <div class="footer-links">
+        <a href="../index.html">Overview</a>
+        <a href="../advisory.html">Experience &amp; Advisory</a>
+        <a href="../research.html">Education &amp; Research</a>
+        <a href="../platforms.html">Glass-Box Systems</a>
+        <a href="https://amazon.com/author/donaldkayum" target="_blank" rel="noopener me">Amazon Author</a>
+        <a href="../advisory.html#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

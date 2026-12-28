@@ -645,6 +645,138 @@ tr:last-child td { border-bottom: none; }
 }
 .form-status[hidden] { display: none; }
 
+/* ---------------- Black-Box Hero Question Grid & Story Cards ---------------- */
+.hook-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+  gap: 0.95rem;
+  margin: 1.6rem 0 1.75rem;
+}
+.hook-card {
+  background: rgba(255, 255, 255, 0.055);
+  border: 1px solid rgba(201, 162, 75, 0.34);
+  border-left: 3px solid var(--gold);
+  border-radius: var(--radius);
+  padding: 1rem 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  text-decoration: none;
+  color: #f8fafc;
+  transition: transform 0.14s ease, background 0.15s ease, border-color 0.15s ease;
+}
+.hook-card:hover {
+  transform: translateY(-2px);
+  background: rgba(255, 255, 255, 0.095);
+  border-color: var(--gold);
+}
+.hook-kicker {
+  font-family: var(--font-sans);
+  font-size: 0.67rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+.hook-q {
+  font-family: var(--font-serif);
+  font-size: 0.96rem;
+  line-height: 1.42;
+  color: #ffffff;
+  font-weight: 600;
+}
+.hook-where {
+  font-family: var(--font-sans);
+  font-size: 0.76rem;
+  line-height: 1.38;
+  color: #b7c8df;
+  margin-top: auto;
+  padding-top: 0.45rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+.hook-where strong { color: #fde68a; font-weight: 700; }
+
+.career-strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+  margin: 0 0 1.85rem;
+  font-family: var(--font-sans);
+}
+.career-era {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--gold);
+  border-radius: var(--radius);
+  padding: 0.9rem 1.1rem;
+  box-shadow: var(--shadow-sm);
+}
+.career-era-years {
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: var(--crimson);
+}
+.career-era-title {
+  font-family: var(--font-serif);
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--bg-navy);
+  margin: 0.18rem 0 0.2rem;
+}
+.career-era-desc {
+  font-size: 0.83rem;
+  color: var(--ink-muted);
+  line-height: 1.45;
+}
+
+.story-kicker {
+  font-family: var(--font-sans);
+  font-size: 0.71rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--crimson);
+  margin-bottom: 0.35rem;
+}
+.story-beat {
+  font-size: 0.94rem;
+  line-height: 1.6;
+  color: #27364c;
+  margin: 0.45rem 0;
+}
+.story-beat strong { color: var(--bg-navy); }
+.story-callout {
+  background: #f8f6ef;
+  border-left: 3px solid var(--gold);
+  border-radius: 4px;
+  padding: 0.65rem 0.85rem;
+  margin: 0.7rem 0 0.95rem;
+  font-family: var(--font-sans);
+  font-size: 0.83rem;
+  line-height: 1.48;
+  color: #2c3e55;
+}
+.story-callout strong { color: var(--bg-navy); }
+.story-cta-box {
+  background: #f8f6ef;
+  border: 1px solid #e3d6b4;
+  border-left: 4px solid var(--gold);
+  border-radius: var(--radius);
+  padding: 1rem 1.2rem;
+  font-size: 0.94rem;
+  color: var(--ink);
+}
+
+section.dark .card {
+  color: var(--ink);
+}
+section.dark .card code {
+  background: #eaf0f7;
+  color: #0e2444;
+}
+
 /* ---------------- Footer ---------------- */
 .site-footer {
   background: var(--bg-obsidian);
