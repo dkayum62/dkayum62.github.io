@@ -770,6 +770,54 @@ tr:last-child td { border-bottom: none; }
   font-size: 0.94rem;
   color: var(--ink);
 }
+.book-teaser-bar {
+  margin-top: 1.65rem;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-left: 5px solid var(--gold);
+  border-radius: var(--radius);
+  padding: 1.25rem 1.5rem;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  align-items: center;
+  gap: 1.35rem;
+  flex-wrap: wrap;
+}
+.book-teaser-covers {
+  display: flex;
+  gap: 0.65rem;
+  flex-shrink: 0;
+}
+.book-teaser-covers img {
+  width: 74px;
+  border-radius: 4px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+.workshop-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.15rem;
+  margin-top: 1.25rem;
+}
+.workshop-card {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--gold);
+  border-radius: var(--radius);
+  padding: 1.15rem 1.25rem;
+  box-shadow: var(--shadow-sm);
+}
+.workshop-card h4 {
+  margin: 0.2rem 0 0.45rem;
+  font-size: 1.02rem;
+  color: var(--bg-navy);
+}
+.workshop-card p {
+  margin: 0;
+  font-size: 0.89rem;
+  line-height: 1.52;
+  color: #334155;
+}
 
 section.dark .card {
   color: var(--ink);
