@@ -15,9 +15,9 @@ Coexists cleanly with the dedicated Agency MBS books & companion labs portal at 
 
 See **[PUBLISHING_PAPERS.md](PUBLISHING_PAPERS.md)** for the 60-second guide (using either the 1-command `scripts/publish_paper.py` helper or editing `site/data/papers.json` directly).
 
-## Activating Serverless Email Delivery on the Contact Form
+## Serverless Email Delivery on the Contact Form
 
-Open `site/js/site.js` and paste a free [Formspree](https://formspree.io/) or [Web3Forms](https://web3forms.com/) endpoint into `CONTACT_CONFIG.formEndpoint` (and update `CONTACT_CONFIG.contactEmail` with your preferred business email). While blank, the form operates cleanly in zero-backend fallback mode (copy formatted brief, `mailto:` prefill, or direct GitHub institutional intake).
+`site/js/site.js` is wired to **Web3Forms** (`https://api.web3forms.com/submit`) delivering institutional inquiries directly to **`don@donkayum.com`** with honeypot spam filtering and automatic graceful fallback (copy formatted brief, `mailto:don@donkayum.com`, or GitHub intake) if a corporate firewall blocks third-party POST endpoints.
 
 ## Custom Domain Configuration (`CNAME`)
 

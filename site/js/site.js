@@ -7,12 +7,13 @@
   "use strict";
 
   // ------------------------------------------------------------------------
-  // CONFIG: Paste a Formspree or Web3Forms endpoint to enable instant email
-  // delivery from the Contact Form. While blank, the form runs seamlessly
-  // in Zero-Backend Fallback Mode (1-click copy brief + mailto + GitHub).
+  // CONFIG: Live Web3Forms delivery to don@donkayum.com with automatic
+  // graceful fallback (1-click copy brief + mailto + GitHub) if blocked
+  // by a strict corporate firewall.
   // ------------------------------------------------------------------------
   var CONTACT_CONFIG = {
-    formEndpoint: "",
+    formEndpoint: "https://api.web3forms.com/submit",
+    web3formsAccessKey: "f9944b1b-9660-40ea-a099-9bb8de7c1cc6",
     contactEmail: "don@donkayum.com",
     linkedinUrl: "https://www.linkedin.com/in/donald-kayum-3bb85a83/",
     githubInquiryUrl: "https://github.com/dkayum62/agency-mbs/issues/new?template=02_prism_and_desk_licensing.yml",
@@ -388,19 +389,54 @@
         "Scope & Notes:\n" + payload.message;
 
       if (CONTACT_CONFIG.formEndpoint) {
+        var submitBtn = contactForm.querySelector('button[type="submit"]');
+        var origLabel = submitBtn ? submitBtn.textContent : "";
+        if (submitBtn) {
+          submitBtn.disabled = true;
+          submitBtn.textContent = "Sending...";
+        }
+        var postBody = CONTACT_CONFIG.web3formsAccessKey
+          ? {
+              access_key: CONTACT_CONFIG.web3formsAccessKey,
+              subject: "[donaldkayum.com] " + payload.track + " — " + payload.organization,
+              from_name: "donaldkayum.com Institutional Inquiry",
+              replyto: payload.email,
+              name: payload.name,
+              organization: payload.organization,
+              email: payload.email,
+              track: payload.track,
+              message: payload.message,
+              botcheck: !!fd.get("botcheck")
+            }
+          : payload;
         fetch(CONTACT_CONFIG.formEndpoint, {
           method: "POST",
           headers: { "Content-Type": "application/json", "Accept": "application/json" },
-          body: JSON.stringify(payload)
+          body: JSON.stringify(postBody)
         })
           .then(function (resp) {
-            if (!resp.ok) throw new Error("Endpoint error");
-            contactStatus.innerHTML = "<strong>Inquiry Sent Successfully.</strong> Thank you, " + escHtml(payload.name) + ". Your request has been routed for private follow-up.";
+            return resp.json().catch(function () { return {}; }).then(function (data) {
+              if (!resp.ok || (CONTACT_CONFIG.web3formsAccessKey && data.success === false)) {
+                throw new Error(data.message || "Endpoint error");
+              }
+              return data;
+            });
+          })
+          .then(function () {
+            contactStatus.innerHTML =
+              "<strong>Inquiry Sent Successfully.</strong> Thank you, " + escHtml(payload.name) +
+              ". Your message has been delivered directly to <strong>" + escHtml(CONTACT_CONFIG.contactEmail) + "</strong> for private follow-up.";
             contactStatus.removeAttribute("hidden");
             contactForm.reset();
           })
           .catch(function () {
             renderFallbackStatus(briefText, payload);
+          })
+          .finally(function () {
+            if (submitBtn) {
+              submitBtn.disabled = false;
+              submitBtn.textContent = origLabel;
+            }
           });
       } else {
         renderFallbackStatus(briefText, payload);
