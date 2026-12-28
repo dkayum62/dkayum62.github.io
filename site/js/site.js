@@ -273,8 +273,8 @@
         var papers = (data && data.papers) || [];
 
         if (featuredCatalogEl) {
-          var top = papers.filter(function (p) { return p.status === "published"; }).slice(0, 3);
-          if (!top.length) top = papers.slice(0, 3);
+          var top = papers.filter(function (p) { return p.status === "published"; }).slice(0, 4);
+          if (!top.length) top = papers.slice(0, 4);
           featuredCatalogEl.innerHTML = top.map(function (p) { return renderPaperCard(p, true); }).join("");
           wirePaperInteractions(featuredCatalogEl);
         }

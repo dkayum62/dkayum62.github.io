@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="google-site-verification" content="6K46HSEErtRyM4q8Al1eQZbn399nIjyhOfwGlvn8Syk" />
+  <meta name="google-site-verification" content="Ulg_53328xIgM_qkWx0XlYUZbjeCT2Fq5sZkoaSURrQ" />
+  <link rel="canonical" href="https://donaldkayum.com/papers/sabr-fokker-planck-rfr-caplets.html" />
+  <link rel="icon" type="image/png" href="../assets/axiomprism_favicon_64.png" />
+  <title>Conservative 1D Fokker-Planck Pure Normal SABR &amp; Regularized RFR Caplets — Donald A Kayum</title>
+  <meta name="description" content="Working paper by Donald A Kayum, MA(Oxon) ACA formulating an M-matrix conservative 1D Fokker-Planck PDE for Pure Normal SABR (beta = 0) eliminating wing butterfly arbitrage, paired with global Tikhonov-regularized USD SOFR RFR caplet stripping." />
+
+  <!-- Google Scholar / Highwire Press Indexing Metadata -->
+  <meta name="citation_title" content="Conservative 1D Fokker-Planck Calibration of Pure Normal SABR (beta = 0) and Global Regularized RFR Caplet Stripping" />
+  <meta name="citation_author" content="Kayum, Donald A" />
+  <meta name="citation_publication_date" content="2026/12/28" />
+  <meta name="citation_online_date" content="2026/12/28" />
+  <meta name="citation_technical_report_institution" content="Independent Quantitative Research, London" />
+  <meta name="citation_language" content="en" />
+  <meta name="citation_pdf_url" content="https://donaldkayum.com/papers/Kayum_2026_SABR_Fokker_Planck_and_RFR_Caplets.pdf" />
+  <meta name="citation_abstract_html_url" content="https://donaldkayum.com/papers/sabr-fokker-planck-rfr-caplets.html" />
+  <meta name="citation_keywords" content="Pure Normal SABR; Fokker-Planck PDE; Butterfly Arbitrage; M-Matrix; USD SOFR Swaptions; RFR Caplet Stripping; Tikhonov Regularization; SABR-BGM3F; Model Risk Management" />
+
+  <!-- OpenGraph & Twitter Cards -->
+  <meta property="og:title" content="Conservative 1D Fokker-Planck Pure Normal SABR (beta = 0) &amp; Global Regularized RFR Caplet Stripping" />
+  <meta property="og:description" content="Eliminates Hagan wing butterfly arbitrage (min density -0.63 -> strictly positive, 91/91 live USD SOFR smiles at 0.35 bp RMSE) and cuts SOFR caplet stripping roughness by 94.5%." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://donaldkayum.com/papers/sabr-fokker-planck-rfr-caplets.html" />
+  <meta property="og:image" content="https://donaldkayum.com/assets/axiomchord_3d_hero.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="stylesheet" href="../css/site.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "Conservative 1D Fokker-Planck Calibration of Pure Normal SABR (beta = 0) and Global Regularized RFR Caplet Stripping",
+    "author": {
+      "@type": "Person",
+      "name": "Donald A Kayum",
+      "alternateName": ["Donald Kayum", "Don Kayum"],
+      "honorificSuffix": "MA(Oxon) ACA",
+      "sameAs": [
+        "https://www.linkedin.com/in/donald-kayum-3bb85a83/",
+        "https://amazon.com/author/donaldkayum",
+        "https://amazon.co.uk/~/e/B0HVT9F2Y4",
+        "https://donaldkayum.com/",
+        "https://github.com/dkayum62"
+      ]
+    },
+    "datePublished": "2026-12-28",
+    "inLanguage": "en",
+    "keywords": ["Pure Normal SABR", "Fokker-Planck PDE", "Butterfly Arbitrage", "USD SOFR Swaptions", "RFR Caplet Stripping", "Tikhonov Regularization", "SABR-BGM3F"],
+    "url": "https://donaldkayum.com/papers/sabr-fokker-planck-rfr-caplets.html",
+    "encoding": {
+      "@type": "MediaObject",
+      "encodingFormat": "application/pdf",
+      "contentUrl": "https://donaldkayum.com/papers/Kayum_2026_SABR_Fokker_Planck_and_RFR_Caplets.pdf"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Donald A Kayum, MA(Oxon) ACA"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <nav class="site-nav" aria-label="Main Navigation">
+    <div class="nav-inner">
+      <a class="nav-brand" href="../index.html">
+        <img src="../assets/axiomprism_favicon_64.png" alt="Donald A Kayum emblem" />
+        <span>Donald A Kayum</span>
+        <span class="nav-brand-sub">MA(Oxon) ACA</span>
+      </a>
+      <div class="nav-menu">
+        <a href="../index.html">Overview</a>
+        <a href="../advisory.html">Experience &amp; Advisory</a>
+        <a href="../research.html" class="active">Education &amp; Research</a>
+        <a href="../platforms.html">Glass-Box Systems</a>
+        <a href="../advisory.html#contact" class="nav-btn">Start a Conversation</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero compact">
+    <div class="container">
+      <div class="eyebrow">Donald A Kayum, MA(Oxon) ACA &middot; Working Paper &middot; December 2026</div>
+      <h1>Conservative 1D Fokker-Planck Calibration of Pure Normal SABR (&beta; = 0) and Global Regularized RFR Caplet Stripping</h1>
+      <p class="hero-lead">
+        <strong>Donald A Kayum, MA(Oxon) ACA</strong> &middot; 5 Pages &middot; JEL: <code>G12</code>, <code>G13</code>, <code>C61</code>, <code>C63</code>
+      </p>
+      <div class="btn-row">
+        <a class="btn btn-gold" href="Kayum_2026_SABR_Fokker_Planck_and_RFR_Caplets.pdf" download>Download Full PDF (5 pp.)</a>
+        <a class="btn btn-outline-light" href="Kayum_2026_SABR_Fokker_Planck_and_RFR_Caplets.pdf" target="_blank" rel="noopener">Open PDF in Browser</a>
+        <a class="btn btn-outline-light" href="../research.html">&larr; All Education &amp; Research</a>
+      </div>
+    </div>
+  </header>
+
+  <section>
+    <div class="container">
+      <div class="paper-highlights" style="margin-top:0;">
+        <div class="paper-hl-item">Zero Butterfly Arbitrage: M-Matrix PDE (&ge; 0) vs. Hagan &minus;0.628 Density</div>
+        <div class="paper-hl-item">Exact Conservation: Mass 1.0000000000 (&lt; 1e&minus;14 Err) &amp; 0.0000 bp Drift</div>
+        <div class="paper-hl-item">91 / 91 Live USD SOFR Smiles Arbitrage-Free at 0.35 bp RMSE</div>
+        <div class="paper-hl-item">RFR Caplet Stripping: &minus;94.5% Roughness &amp; &minus;81.8% Max Jump Cut</div>
+      </div>
+
+      <article class="card" style="margin-top:1.4rem;">
+        <h2>Abstract</h2>
+        <p>
+          Post-LIBOR USD SOFR swaption and caplet desks rely heavily on the SABR stochastic volatility model to interpolate volatility smiles and price non-linear interest-rate options, CMS spread notes, and MSR hedging frontiers. Yet standard asymptotic Hagan (2002) expansions break down silently in deep out-of-the-money wings and long-dated high vol-of-vol regimes, producing negative Breeden&ndash;Litzenberger implied densities and butterfly arbitrage&mdash;not only under CEV exponents (&beta; = 0.50, plunging to &minus;146.68 density) but even under Pure Normal SABR (&beta; = 0), where a stressed 10Y &times; 10Y swaption smile drops to &minus;0.628 density across 53 strike nodes (&minus;325 bp below forward) while over-extrapolating &minus;300 bp wing volatility by +54.65 bp.
+        </p>
+        <p>
+          We formulate a strictly conservative, finite-volume 1D Fokker-Planck PDE solver for Pure Normal SABR (&beta; = 0) stepped implicitly with Rannacher start-up, proving analytically via M-matrix monotonicity that the transition density remains non-negative everywhere with machine-precision mass conservation (1.0000000000) and 0.0000 bp martingale forward drift. Paired with exact finite-volume cell integration, the PDE achieves 0.07&ndash;0.35 bp smile RMSE across 1Y&ndash;10Y expiries (5/5 arbitrage-free; replicating 91/91 strictly butterfly-free live USD SOFR smiles at 0.35 bp RMSE). Second, replacing naive sequential bootstrapping with global second-difference Tikhonov regularization for SOFR RFR caplet stripping cuts forward-caplet curve roughness by 94.5% (6.54 down to 0.36 bp), shrinks maximum quarterly sawtooth jumps from 16.84 to 3.06 bp, and reduces true forward-curve RMSE by 17.1% while maintaining 0.61 bp ATM cap fit.
+        </p>
+
+        <div class="paper-figures-grid">
+          <figure>
+            <img src="../assets/paper4_fig1_sabr_density_butterfly.svg" alt="Figure 1: 10Yx10Y Pure Normal SABR Smile Divergence and Breeden-Litzenberger Negative Density Breakdown vs Conservative 1D Fokker-Planck PDE" />
+            <figcaption><strong>Figure 1:</strong> Stressed 10Y&times;10Y Pure Normal SABR smile divergence and Hagan (2002) negative-density butterfly arbitrage (&minus;0.63) eliminated completely by the conservative 1D Fokker-Planck PDE.</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/paper4_fig2_rfr_caplet_strip.svg" alt="Figure 2: Stripped Forward SOFR Caplet Normal Volatility (Naive Bootstrap Sawtooth vs Global Tikhonov Regularization) and ATM Cap Repricing Fit" />
+            <figcaption><strong>Figure 2:</strong> Forward USD SOFR caplet stripping (1Y&ndash;10Y): Global Tikhonov regularization cuts bootstrap sawtooth roughness by 94.5% while holding 0.61 bp ATM cap fit.</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/paper4_fig3_sabr_pde_convergence.svg" alt="Figure 3: Swaption Smile Calibration RMSE across 1Y to 10Y Expiries and Wing Butterfly Arbitrage Audit" />
+            <figcaption><strong>Figure 3:</strong> Multi-expiry calibration RMSE (0.07&ndash;0.35 bp) and deep-wing minimum implied density audit across 1Y&ndash;10Y USD SOFR slices.</figcaption>
+          </figure>
+        </div>
+
+        <div class="story-cta-box" style="margin-top:1.5rem;">
+          <strong>Go Deeper Into the Glass Box:</strong> Both the conservative 1D Fokker-Planck Pure Normal <code>SABR</code> solver and the dual-mode global regularized <code>RFR</code> caplet stripper run live inside <strong>axiomCHORD&#8482; 1.0.0</strong> (USD Term SOFR IRD &amp; Exotics) and power the <code>MSR v2.3</code> option carry frontier inside <strong>axiomPRISM&#8482; 2.0.0</strong>, and are taught hands-on in Workshop Module D.
+          <div class="btn-row" style="margin-top:0.75rem;">
+            <a class="btn btn-navy btn-sm" href="../platforms.html#chord">Inspect axiomCHORD&#8482; 1.0.0</a>
+            <a class="btn btn-gold btn-sm" href="../advisory.html#workshops">Explore Workshop Module D</a>
+            <a class="btn btn-outline-dark btn-sm" href="../advisory.html?track=Independent%20Model%20Validation%20(SR%2011-7%20%2F%20MAR32%20%2F%20CCAR)#contact">Discuss Rates Validation</a>
+          </div>
+        </div>
+
+        <h3 style="margin-top:1.5rem;">Citation (BibTeX &amp; APA)</h3>
+        <pre class="cite-box">@unpublished{kayum2026sabr_rfr,
+  author = {Kayum, Donald A},
+  title  = {Conservative 1D Fokker-Planck Calibration of Pure Normal SABR ($\beta = 0$) and Global Regularized RFR Caplet Stripping},
+  year   = {2026},
+  month  = {December},
+  url    = {https://donaldkayum.com/papers/sabr-fokker-planck-rfr-caplets.html},
+  note   = {Working Paper, Independent Quantitative Research, London}
+}</pre>
+        <p style="font-size:0.9rem;color:var(--ink-muted);">
+          <strong>APA:</strong> Kayum, D. A. (2026, December). <em>Conservative 1D Fokker-Planck calibration of pure normal SABR (&beta; = 0) and global regularized RFR caplet stripping</em> [Working paper]. Independent Quantitative Research, London. https://donaldkayum.com/papers/sabr-fokker-planck-rfr-caplets.html
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><strong>&copy; 2026 Donald A Kayum, MA(Oxon) ACA</strong> &middot; Independent Consultancy, Education &amp; Glass-Box Systems &middot; London</div>
+      <div class="footer-links">
+        <a href="../index.html">Overview</a>
+        <a href="../advisory.html">Experience &amp; Advisory</a>
+        <a href="../research.html">Education &amp; Research</a>
+        <a href="../platforms.html">Glass-Box Systems</a>
+        <a href="https://amazon.com/author/donaldkayum" target="_blank" rel="noopener me">Amazon Author</a>
+        <a href="../advisory.html#contact">Contact</a>
+      </div>
+    </div>
+    <div class="container">
+      <div class="footer-disclaimer">
+        <strong>Notice:</strong> Published solely for independent quantitative research and educational purposes&mdash;not investment advice or a solicitation.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "cd4328f9eb8f49cb803fcfe35abc9d47"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

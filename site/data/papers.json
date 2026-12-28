@@ -115,30 +115,44 @@
       "apa": "Kayum, D. A. (2026, November). Smoothness matters more than fit: Why unconstrained tree models corrupt Agency MBS convexity and fail FRTB MAR32 P&L attribution [Working paper]. Independent Quantitative Research, London. https://donaldkayum.com/papers/smoothness-frtb-mar32.html"
     },
     {
-      "id": "kayum-2027-sabr-pde-rfr-caplets",
-      "status": "forthcoming",
-      "statusLabel": "Forthcoming · Q1 2027",
+      "id": "kayum-2026-sabr-pde-rfr-caplets",
+      "status": "published",
+      "statusLabel": "Working Paper · Full PDF",
       "category": "Interest Rate Derivatives",
-      "date": "Q1 2027 (Forthcoming)",
-      "pages": null,
+      "date": "December 2026",
+      "pages": 5,
       "title": "Conservative 1D Fokker-Planck Calibration of Pure Normal SABR (beta = 0) and Global Regularized RFR Caplet Stripping",
       "authors": "Donald A Kayum, MA(Oxon) ACA",
-      "venue": "Independent Quantitative Working Paper Series",
-      "jel": ["G12", "G13", "C63"],
-      "tags": ["Pure Normal SABR", "Fokker-Planck PDE", "SOFR Caplets", "SABR-BGM3F", "Butterfly Arbitrage"],
-      "pdf": null,
+      "venue": "Working Paper (SSRN / Journal of Derivatives Submission Track)",
+      "jel": ["G12", "G13", "C61", "C63"],
+      "tags": ["Pure Normal SABR", "Fokker-Planck PDE", "SOFR Caplets", "Tikhonov Regularization", "Butterfly Arbitrage", "SABR-BGM3F"],
+      "pdf": "papers/Kayum_2026_SABR_Fokker_Planck_and_RFR_Caplets.pdf",
+      "pageUrl": "papers/sabr-fokker-planck-rfr-caplets.html",
       "ssrnUrl": "",
-      "summary": "Develops a strictly butterfly-arbitrage-free 1D conservative Fokker-Planck PDE solver for Pure Normal SABR (beta = 0) coupled with global regularized RFR caplet stripping across USD Term SOFR and swaption volatility cubes.",
-      "abstract": "Standard asymptotic Hagan expansions for normal and shifted-lognormal SABR break down in deep out-of-the-money wings and low-rate regimes, producing negative implied risk-neutral densities and calendar/butterfly arbitrage across swaption and caplet surfaces. We implement a conservative finite-volume 1D Fokker-Planck PDE formulation for Pure Normal SABR (beta = 0) that preserves non-negative transition density by construction across 91/91 live USD SOFR swaption expiry-tenor smiles (0.35 bp RMSE). Coupled with dual-mode global Tikhonov-regularized RFR caplet stripping (1.03 bp ATM RMSE) inside a decoupled QuantLib convention layer and Numba float64 stochastic-volatility forward market model (SABR-BGM3F), the framework eliminates exotic pricing arbitrage across Bermudan swaptions, CMS spread options, and barrier caps while supporting 260-day full-revaluation Historical VaR and 15x15 Cross-Gamma MTD P&L attribution.",
+      "summary": "Proves via M-matrix monotonicity that a conservative 1D finite-volume Fokker-Planck PDE eliminates Hagan wing butterfly arbitrage (even under Pure Normal SABR where Hagan hits -0.628 density), achieves 91/91 live arbitrage-free USD SOFR smiles (0.35 bp RMSE), and cuts RFR caplet stripping roughness by 94.5%.",
+      "abstract": "Post-LIBOR USD SOFR swaption and caplet desks rely heavily on the SABR stochastic volatility model to interpolate volatility smiles and price non-linear interest-rate options, CMS spread notes, and MSR hedging frontiers. Yet standard asymptotic Hagan (2002) expansions break down silently in deep out-of-the-money wings and long-dated high vol-of-vol regimes, producing negative Breeden-Litzenberger implied densities and butterfly arbitrage—not only under CEV exponents (beta = 0.50, plunging to -146.68 density) but even under Pure Normal SABR (beta = 0), where a stressed 10Y x 10Y swaption smile drops to -0.628 density across 53 strike nodes (-325 bp below forward) while over-extrapolating -300 bp wing volatility by +54.65 bp. We formulate a strictly conservative, finite-volume 1D Fokker-Planck PDE solver for Pure Normal SABR (beta = 0) stepped implicitly with Rannacher start-up, proving analytically via M-matrix monotonicity that the transition density remains non-negative everywhere with machine-precision mass conservation (1.0000000000) and 0.0000 bp martingale forward drift. Paired with exact finite-volume cell integration, the PDE achieves 0.07-0.35 bp smile RMSE across 1Y-10Y expiries (5/5 arbitrage-free; replicating 91/91 strictly butterfly-free live USD SOFR smiles at 0.35 bp RMSE). Second, replacing naive sequential bootstrapping with global second-difference Tikhonov regularization for SOFR RFR caplet stripping cuts forward-caplet curve roughness by 94.5% (6.54 down to 0.36 bp), shrinks maximum quarterly sawtooth jumps from 16.84 to 3.06 bp, and reduces true forward-curve RMSE by 17.1% while maintaining 0.61 bp ATM cap fit.",
       "highlights": [
-        "91 / 91 Live USD SOFR Smiles Strictly Butterfly-Arbitrage-Free",
-        "0.35 bp Swaption Skew RMSE · 1.03 bp Global RFR Caplet Strip",
-        "Benchmarking SABR-BGM3F vs. HW2F-GSR, LGM1F & G2++",
-        "260-Day Full-Revaluation VaR, FRTB ES & Fed CCAR Stress"
+        "Zero Butterfly Arbitrage: M-Matrix PDE (>= 0) vs. Hagan -0.628 Density",
+        "Exact Conservation: Mass 1.0000000000 (< 1e-14 Err) & 0.0000 bp Drift",
+        "91 / 91 Live USD SOFR Smiles Arbitrage-Free at 0.35 bp RMSE",
+        "RFR Caplet Stripping: -94.5% Roughness & -81.8% Max Jump Cut"
       ],
-      "figures": [],
-      "bibtex": "@unpublished{kayum2027sabr_rfr,\n  author = {Kayum, Donald A},\n  title  = {Conservative 1D Fokker-Planck Calibration of Pure Normal SABR ($\\beta = 0$) and Global Regularized RFR Caplet Stripping},\n  year   = {2027},\n  note   = {Forthcoming Working Paper, Independent Quantitative Research, London}\n}",
-      "apa": "Kayum, D. A. (2027). Conservative 1D Fokker-Planck calibration of pure normal SABR (beta = 0) and global regularized RFR caplet stripping [Forthcoming working paper]. Independent Quantitative Research, London."
+      "figures": [
+        {
+          "src": "assets/paper4_fig1_sabr_density_butterfly.svg",
+          "caption": "Figure 1: Stressed 10Yx10Y Pure Normal SABR smile divergence and Hagan (2002) negative-density butterfly arbitrage eliminated by the conservative 1D Fokker-Planck PDE."
+        },
+        {
+          "src": "assets/paper4_fig2_rfr_caplet_strip.svg",
+          "caption": "Figure 2: Stripped forward USD SOFR caplet volatility (naive bootstrap sawtooth vs. global Tikhonov regularization, -94.5% roughness) and ATM cap fit."
+        },
+        {
+          "src": "assets/paper4_fig3_sabr_pde_convergence.svg",
+          "caption": "Figure 3: Multi-expiry swaption calibration RMSE (0.07-0.35 bp) and deep-wing minimum implied density audit across 1Y-10Y slices."
+        }
+      ],
+      "bibtex": "@unpublished{kayum2026sabr_rfr,\n  author = {Kayum, Donald A},\n  title  = {Conservative 1D Fokker-Planck Calibration of Pure Normal SABR ($\\beta = 0$) and Global Regularized RFR Caplet Stripping},\n  year   = {2026},\n  month  = {December},\n  url    = {https://donaldkayum.com/papers/sabr-fokker-planck-rfr-caplets.html},\n  note   = {Working Paper, Independent Quantitative Research, London}\n}",
+      "apa": "Kayum, D. A. (2026, December). Conservative 1D Fokker-Planck calibration of pure normal SABR (beta = 0) and global regularized RFR caplet stripping [Working paper]. Independent Quantitative Research, London. https://donaldkayum.com/papers/sabr-fokker-planck-rfr-caplets.html"
     },
     {
       "id": "kayum-2027-msr-cash-vm-trap",
