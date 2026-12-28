@@ -315,15 +315,17 @@ section.dark .section-lead { color: #c7d6ea; }
   justify-content: space-between;
   min-height: 70px;
 }
-.platform-logo-bar img { height: 42px; width: auto; max-width: 220px; display: block; }
+.platform-logo-bar img { height: 36px; width: auto; max-width: 185px; display: block; }
 .platform-ver {
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.7rem;
   font-weight: 700;
   color: #e2e8f0;
   background: rgba(255, 255, 255, 0.1);
   padding: 0.2rem 0.5rem;
   border-radius: 4px;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 .spec-list { margin: 0.6rem 0 1rem; padding-left: 1.15rem; font-size: 0.94rem; }
 .spec-list li { margin-bottom: 0.4rem; }
