@@ -1,6 +1,6 @@
 # How to Publish a New Research Paper (60 Seconds)
 
-Every research paper card, topic filter pill, abstract drawer, BibTeX/APA citation block, download link, and inline PDF viewer on **`https://dkayum62.github.io/research.html`** is generated automatically from **`site/data/papers.json`** and **`site/papers/`**.
+Every research paper card, topic filter pill, abstract drawer, BibTeX/APA citation block, download link, and inline PDF viewer on **`https://donaldkayum.com/research.html`** is generated automatically from **`site/data/papers.json`** and **`site/papers/`**.
 
 ## Option A — One-Command CLI (`scripts/publish_paper.py`)
 

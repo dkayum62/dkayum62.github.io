@@ -1,4 +1,4 @@
-# Donald A Kayum, MA(Oxon) ACA — Quantitative Infrastructure & Research (`https://dkayum62.github.io/`)
+# Donald A Kayum, MA(Oxon) ACA — Quantitative Infrastructure & Research (`https://donaldkayum.com/`)
 
 Official flagship website and open research-paper hub for **Donald A Kayum, MA(Oxon) ACA**, showcasing three standalone institutional platforms:
 
@@ -7,7 +7,7 @@ Official flagship website and open research-paper hub for **Donald A Kayum, MA(O
 - **`axiomFLUX™ 2.0`** — Institutional Energy Commodities, SABR Delta-Grid Volatility Surfaces & 260-Day Full-Revaluation Historical VaR suite
 - **Research Papers Library (`site/research.html`)** — Direct PDF hosting, inline browser reader, topic search/filtering, and 1-click BibTeX & APA citations
 
-Coexists cleanly with the dedicated Agency MBS books & companion labs portal at **https://dkayum62.github.io/agency-mbs/**.
+Coexists cleanly with the dedicated Agency MBS books & companion labs portal at **https://donaldkayum.com/agency-mbs/**.
 
 ---
 
@@ -19,8 +19,6 @@ See **[PUBLISHING_PAPERS.md](PUBLISHING_PAPERS.md)** for the 60-second guide (us
 
 Open `site/js/site.js` and paste a free [Formspree](https://formspree.io/) or [Web3Forms](https://web3forms.com/) endpoint into `CONTACT_CONFIG.formEndpoint` (and update `CONTACT_CONFIG.contactEmail` with your preferred business email). While blank, the form operates cleanly in zero-backend fallback mode (copy formatted brief, `mailto:` prefill, or direct GitHub institutional intake).
 
-## Connecting a Custom Domain (`CNAME`)
+## Custom Domain Configuration (`CNAME`)
 
-1. Purchase your domain (e.g., `donaldkayum.com` or a dedicated product domain).
-2. Copy `CNAME.example` to `CNAME` containing only your domain name (one line, no `https://`).
-3. Point your DNS `A` records (`185.199.108.153`–`185.199.111.153`) or `CNAME` (`dkayum62.github.io`) and enable **Enforce HTTPS** in GitHub Pages settings.
+Live on **`https://donaldkayum.com/`** via root `CNAME` (copied automatically into `site/CNAME` by `.github/workflows/pages.yml`), with apex `A`/`AAAA` records and `www` `CNAME` (`dkayum62.github.io`) hosted on Cloudflare DNS (`DNS only`) and `301` redirects from `donkayum.com` and `kayumresearch.com`.

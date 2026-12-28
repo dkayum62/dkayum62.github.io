@@ -17,7 +17,7 @@
     linkedinUrl: "https://www.linkedin.com/in/donald-kayum-3bb85a83/",
     githubInquiryUrl: "https://github.com/dkayum62/agency-mbs/issues/new?template=02_prism_and_desk_licensing.yml",
     githubProfileUrl: "https://github.com/dkayum62",
-    agencyMbsPortalUrl: "https://dkayum62.github.io/agency-mbs/"
+    agencyMbsPortalUrl: "https://donaldkayum.com/agency-mbs/"
   };
 
   // ---------------- Mobile Navigation Toggle ----------------

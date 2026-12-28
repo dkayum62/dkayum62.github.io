@@ -1,4 +1,4 @@
-"""One-command helper to publish a new PDF research paper to dkayum62.github.io.
+"""One-command helper to publish a new PDF research paper to donaldkayum.com.
 
 Example:
     python scripts/publish_paper.py ^
