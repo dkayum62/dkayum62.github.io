@@ -15,7 +15,7 @@
     formEndpoint: "https://api.web3forms.com/submit",
     web3formsAccessKey: "f9944b1b-9660-40ea-a099-9bb8de7c1cc6",
     contactEmail: "don@donkayum.com",
-    linkedinUrl: "https://www.linkedin.com/in/donald-kayum-3bb85a83/",
+    linkedinUrl: "https://www.linkedin.com/in/donaldkayum/",
     githubInquiryUrl: "https://github.com/dkayum62/agency-mbs/issues/new?template=02_prism_and_desk_licensing.yml",
     githubProfileUrl: "https://github.com/dkayum62",
     agencyMbsPortalUrl: "https://donaldkayum.com/agency-mbs/"
