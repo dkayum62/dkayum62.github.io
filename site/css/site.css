@@ -698,6 +698,48 @@ tr:last-child td { border-bottom: none; }
 }
 .hook-where strong { color: #fde68a; font-weight: 700; }
 
+.principal-bio-header {
+  display: flex;
+  align-items: center;
+  gap: 1.75rem;
+  margin: 0 0 1.85rem;
+}
+.principal-portrait-wrap {
+  flex: 0 0 auto;
+}
+.principal-portrait {
+  display: block;
+  width: 164px;
+  height: 164px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 2px solid var(--gold);
+  box-shadow: var(--shadow-md, 0 8px 24px rgba(11, 23, 42, 0.14));
+  background: var(--bg-navy);
+}
+.principal-bio-copy {
+  flex: 1 1 auto;
+}
+.principal-bio-copy .section-lead {
+  margin-bottom: 0.75rem;
+}
+.principal-credentials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  font-family: var(--font-sans);
+}
+.principal-credential-pill {
+  display: inline-block;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--bg-navy);
+  background: rgba(201, 162, 75, 0.14);
+  border: 1px solid rgba(201, 162, 75, 0.42);
+  border-radius: 999px;
+  padding: 0.22rem 0.68rem;
+}
+
 .career-strip {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -880,4 +922,6 @@ section.dark .card code {
   .nav-menu.open { display: flex; }
   .nav-inner { flex-wrap: wrap; }
   .book-card-flex { flex-direction: column; }
+  .principal-bio-header { flex-direction: column; align-items: flex-start; gap: 1.1rem; }
+  .principal-portrait { width: 136px; height: 136px; }
 }
