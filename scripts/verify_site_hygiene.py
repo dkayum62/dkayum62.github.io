@@ -116,9 +116,13 @@ def main() -> int:
                 errors.append(f"Paper `{pid}` references missing figure `{fig_src}`")
 
     # Every PDF anywhere inside site/ MUST be explicitly listed in papers.json
+    # (or explicitly allowlisted here as an official static brochure PDF)
+    allowed_static_pdfs = {
+        str((SITE_DIR / "assets" / "Donald_A_Kayum_Practice_Profile_2027.pdf").resolve()),
+    }
     actual_pdfs = [p for p in site_files if p.suffix.lower() == ".pdf"]
     for pdf_p in actual_pdfs:
-        if str(pdf_p.resolve()) not in declared_pdfs:
+        if str(pdf_p.resolve()) not in declared_pdfs and str(pdf_p.resolve()) not in allowed_static_pdfs:
             errors.append(f"Unindexed PDF in site/ (not registered in papers.json): {pdf_p.relative_to(REPO_ROOT)}")
 
     # 3. Validate required pages, JSON-LD, XML sitemap, and local asset links

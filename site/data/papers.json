@@ -12,8 +12,25 @@
       "title": "Capital Allocation, Hedge Effectiveness, and Risk-Adjusted Returns in Agency MBS: An Executive Framework",
       "authors": "Donald A Kayum, MA(Oxon) ACA",
       "venue": "Executive Research Briefing (CIOs, CROs, CFOs, Treasurers & Valuation Committees)",
-      "jel": ["G11", "G21", "G28", "G32"],
-      "tags": ["Executive Briefing", "Capital Allocation", "Euler RAROC", "ROAC", "Hedge Effectiveness", "Native Prepayment Calibration", "Independent Model Validation", "Product Control IPV", "Bank ALM", "eSLR", "Full-Revaluation HVaR"],
+      "jel": [
+        "G11",
+        "G21",
+        "G28",
+        "G32"
+      ],
+      "tags": [
+        "Executive Briefing",
+        "Capital Allocation",
+        "Euler RAROC",
+        "ROAC",
+        "Hedge Effectiveness",
+        "Native Prepayment Calibration",
+        "Independent Model Validation",
+        "Product Control IPV",
+        "Bank ALM",
+        "eSLR",
+        "Full-Revaluation HVaR"
+      ],
       "pdf": "papers/Kayum_2027_Capital_Allocation_Hedge_Effectiveness_and_RAROC_Agency_MBS.pdf",
       "pageUrl": "papers/capital-allocation-hedge-effectiveness-raroc.html",
       "ssrnUrl": "",
@@ -52,8 +69,23 @@
       "title": "Beyond Point Estimates: Skew-Aware Entropic Model Risk Reserves (MRVA) and Four-Bucket OAS Attribution for Agency MBS",
       "authors": "Donald A Kayum, MA(Oxon) ACA",
       "venue": "Working Paper (SSRN / Journal of Fixed Income Submission Track)",
-      "jel": ["G12", "G13", "G21", "G28", "C11"],
-      "tags": ["Agency MBS", "MRVA", "Entropic Risk Measure", "Four-Bucket OAS", "Unscented Transform", "Prudent Valuation", "BWIC Shading", "SR 11-7"],
+      "jel": [
+        "G12",
+        "G13",
+        "G21",
+        "G28",
+        "C11"
+      ],
+      "tags": [
+        "Agency MBS",
+        "MRVA",
+        "Entropic Risk Measure",
+        "Four-Bucket OAS",
+        "Unscented Transform",
+        "Prudent Valuation",
+        "BWIC Shading",
+        "SR 11-7"
+      ],
       "pdf": "papers/Kayum_2026_Entropic_MRVA_and_Four_Bucket_OAS.pdf",
       "pageUrl": "papers/entropic-mrva-four-bucket-oas.html",
       "ssrnUrl": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7892500",
@@ -88,8 +120,23 @@
       "title": "Why Specified Pool Stories Don't Add Up: Double-Story Sub-Additivity, Cross-Coupon Sign Flips, and Two-Pillar Pay-Up Decomposition",
       "authors": "Donald A Kayum, MA(Oxon) ACA",
       "venue": "Working Paper (SSRN / Journal of Fixed Income Submission Track)",
-      "jel": ["G12", "G13", "G14", "G21", "R31"],
-      "tags": ["Agency MBS", "Specified Pools", "Pay-Ups", "Sub-Additivity", "Cross-Coupon Sign Flip", "Loan-Size Barbell", "Servicer Spread", "Two-Pillar Decomposition"],
+      "jel": [
+        "G12",
+        "G13",
+        "G14",
+        "G21",
+        "R31"
+      ],
+      "tags": [
+        "Agency MBS",
+        "Specified Pools",
+        "Pay-Ups",
+        "Sub-Additivity",
+        "Cross-Coupon Sign Flip",
+        "Loan-Size Barbell",
+        "Servicer Spread",
+        "Two-Pillar Decomposition"
+      ],
       "pdf": "papers/Kayum_2026_Specified_Pool_Subadditivity_and_Sign_Flips.pdf",
       "pageUrl": "papers/specified-pool-subadditivity-sign-flips.html",
       "ssrnUrl": "",
@@ -128,8 +175,20 @@
       "title": "Smoothness Matters More Than Fit: Why Unconstrained Tree Models Corrupt Agency MBS Convexity and Fail FRTB MAR32 P&L Attribution",
       "authors": "Donald A Kayum, MA(Oxon) ACA",
       "venue": "Working Paper (SSRN / Journal of Fixed Income Submission Track)",
-      "jel": ["G12", "G13", "G21", "C58"],
-      "tags": ["Agency MBS", "Option-Adjusted Convexity", "FRTB MAR32 PLA", "Monotone Lattice", "Dykstra Projection", "Prepayment Modeling"],
+      "jel": [
+        "G12",
+        "G13",
+        "G21",
+        "C58"
+      ],
+      "tags": [
+        "Agency MBS",
+        "Option-Adjusted Convexity",
+        "FRTB MAR32 PLA",
+        "Monotone Lattice",
+        "Dykstra Projection",
+        "Prepayment Modeling"
+      ],
       "pdf": "papers/Kayum_2026_Agency_MBS_Smoothness_and_FRTB_MAR32.pdf",
       "pageUrl": "papers/smoothness-frtb-mar32.html",
       "ssrnUrl": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7764758",
@@ -164,8 +223,20 @@
       "title": "Conservative 1D Fokker-Planck Calibration of Pure Normal SABR (beta = 0) and Global Regularized RFR Caplet Stripping",
       "authors": "Donald A Kayum, MA(Oxon) ACA",
       "venue": "Working Paper (SSRN / Journal of Derivatives Submission Track)",
-      "jel": ["G12", "G13", "C61", "C63"],
-      "tags": ["Pure Normal SABR", "Fokker-Planck PDE", "SOFR Caplets", "Tikhonov Regularization", "Butterfly Arbitrage", "SABR-BGM3F"],
+      "jel": [
+        "G12",
+        "G13",
+        "C61",
+        "C63"
+      ],
+      "tags": [
+        "Pure Normal SABR",
+        "Fokker-Planck PDE",
+        "SOFR Caplets",
+        "Tikhonov Regularization",
+        "Butterfly Arbitrage",
+        "SABR-BGM3F"
+      ],
       "pdf": "papers/Kayum_2026_SABR_Fokker_Planck_and_RFR_Caplets.pdf",
       "pageUrl": "papers/sabr-fokker-planck-rfr-caplets.html",
       "ssrnUrl": "",
@@ -204,8 +275,18 @@
       "title": "The Non-Linear T+1 Cash Variation Margin Trap in Single-Family MSR Hedging: Option Frontiers, Basel III CET1 Cliffs, and GNMA RBCR",
       "authors": "Donald A Kayum, MA(Oxon) ACA",
       "venue": "Independent Quantitative Working Paper Series",
-      "jel": ["G21", "G28", "G32"],
-      "tags": ["MSR Hedging", "Variation Margin", "Basel III CET1", "GNMA APM 22-09", "Recapture Mismatch"],
+      "jel": [
+        "G21",
+        "G28",
+        "G32"
+      ],
+      "tags": [
+        "MSR Hedging",
+        "Variation Margin",
+        "Basel III CET1",
+        "GNMA APM 22-09",
+        "Recapture Mismatch"
+      ],
       "pdf": null,
       "ssrnUrl": "",
       "summary": "Analyzes why linear swap and TBA hedges expose mortgage servicers to acute T+1 cash variation-margin drains during rate sell-offs despite offsetting illiquid MSR valuation gains, and constructs capital-aware option and collar carry frontiers.",
@@ -221,6 +302,47 @@
       "apa": "Kayum, D. A. (2027). The non-linear T+1 cash variation margin trap in single-family MSR hedging: Option frontiers, Basel III CET1 cliffs, and GNMA RBCR [Forthcoming working paper]. Independent Quantitative Research, London."
     },
     {
+      "id": "kayum-2027-credit-correlation-ird-skew",
+      "status": "forthcoming",
+      "statusLabel": "Forthcoming · Q2 2027",
+      "category": "Credit Derivatives & Multi-Currency IRD",
+      "date": "Q2 2027 (Forthcoming)",
+      "pages": 6,
+      "title": "Credit Derivatives Base Correlation, FFT Synthetic CDO Reserving, and Multi-Currency Exotic IRD Skew Governance",
+      "authors": "Donald A Kayum, MA(Oxon) ACA",
+      "venue": "Working Paper (Forthcoming Q2 2027)",
+      "jel": [
+        "G12",
+        "G13",
+        "G21",
+        "G28"
+      ],
+      "tags": [
+        "Credit Derivatives",
+        "Base Correlation",
+        "Synthetic CDOs",
+        "FFT Copula",
+        "Multi-Currency IRD",
+        "Bermudan Swaptions",
+        "PRDCs",
+        "PVA",
+        "FRTB"
+      ],
+      "pdf": "",
+      "pageUrl": "",
+      "ssrnUrl": "",
+      "summary": "Draws on global Product Control and Structured Credit IPV across iTraxx/CDX tranches, Gaussian copula FFT CDO valuation, PSD shrinkage correlation matrices, and multi-currency Bermudan/PRDC skew calibration under PVA and FRTB governance.",
+      "abstract": "Draws on global Product Control and Structured Credit Independent Price Verification across iTraxx and CDX index tranches, Gaussian copula Fast Fourier Transform (FFT) synthetic CDO valuation, Positive Semi-Definite (PSD) shrinkage correlation matrices, and multi-currency Bermudan swaption and PRDC skew calibration under Prudential Valuation Adjustment (PVA) and FRTB market-risk governance.",
+      "highlights": [
+        "Single-Name CDS & iTraxx/CDX Compound vs. Base Correlation Skew Governance",
+        "Gaussian Copula FFT Synthetic CDO Valuation & PSD Shrinkage Correlation Matrices",
+        "Multi-Currency IRD (All G10/EM) Bermudan & PRDC Volatility Skew Verification"
+      ],
+      "figures": [],
+      "bibtex": "",
+      "apa": ""
+    },
+    {
       "id": "kayum-2027-energy-sabr-var",
       "status": "forthcoming",
       "statusLabel": "Forthcoming · Q2 2027",
@@ -230,8 +352,18 @@
       "title": "Sculpted Monthly Energy Portfolios Under SABR Delta-Grid Volatility Surfaces and 260-Day Full-Revaluation Historical VaR",
       "authors": "Donald A Kayum, MA(Oxon) ACA",
       "venue": "Independent Quantitative Working Paper Series",
-      "jel": ["G13", "Q41", "C63"],
-      "tags": ["Energy Derivatives", "SABR Volatility Surface", "WTI / Natural Gas / NGLs", "Historical VaR", "ASC 820"],
+      "jel": [
+        "G13",
+        "Q41",
+        "C63"
+      ],
+      "tags": [
+        "Energy Derivatives",
+        "SABR Volatility Surface",
+        "WTI / Natural Gas / NGLs",
+        "Historical VaR",
+        "ASC 820"
+      ],
       "pdf": null,
       "ssrnUrl": "",
       "summary": "Examines cross-commodity valuation, sculpted monthly scheduling, and full-revaluation Historical VaR / CVaR across 18 crude, natural gas, basis-hub, and Mont Belvieu NGL instruments.",
