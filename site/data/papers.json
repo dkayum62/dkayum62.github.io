@@ -1,7 +1,47 @@
 {
   "schema_version": "1.0",
-  "updated": "2026-12-28",
+  "updated": "2027-01-01",
   "papers": [
+    {
+      "id": "kayum-2027-capital-allocation-hedge-effectiveness-raroc",
+      "status": "published",
+      "statusLabel": "Executive Briefing · Full PDF",
+      "category": "Executive Briefing & Capital Allocation",
+      "date": "January 2027",
+      "pages": 7,
+      "title": "Capital Allocation, Hedge Effectiveness, and Risk-Adjusted Returns in Agency MBS: An Executive Framework",
+      "authors": "Donald A Kayum, MA(Oxon) ACA",
+      "venue": "Executive Research Briefing (CIOs, CROs, CFOs, Treasurers & Valuation Committees)",
+      "jel": ["G11", "G21", "G28", "G32"],
+      "tags": ["Executive Briefing", "Capital Allocation", "Euler RAROC", "ROAC", "Hedge Effectiveness", "Native Prepayment Calibration", "Independent Model Validation", "Product Control IPV", "Bank ALM", "eSLR", "Full-Revaluation HVaR"],
+      "pdf": "papers/Kayum_2027_Capital_Allocation_Hedge_Effectiveness_and_RAROC_Agency_MBS.pdf",
+      "pageUrl": "papers/capital-allocation-hedge-effectiveness-raroc.html",
+      "ssrnUrl": "",
+      "summary": "Plain-English boardroom briefing for CIOs, CROs, CFOs, and Treasurers demonstrating native dual-mode Tier-1 prepayment calibration (zero manual dial-turning), worked hedge effectiveness (98% VR, -62% tracking error vs. Single 10Y), +$3.20M/yr zero-equity desk reallocation, 21.02% Enterprise Euler RAROC (+$1.575B EVA), -61.6% tail Sharpe penalty, +41.1% full-reval HVaR gap, and independent validation / Product Control IPV.",
+      "abstract": "Senior leadership across U.S. bank treasuries, Federal Home Loan Banks, mortgage REITs, GSEs, and institutional asset managers face a recurring capital dilemma in Agency Mortgage-Backed Securities (MBS): headline carry and static Option-Adjusted Spreads (OAS) routinely conceal curve exposure, negative convexity bleed, overnight cash variation-margin drains, and leverage-ratio inefficiencies. Most institutions attempt to govern these books by bolting a separate external vendor prepayment engine onto a valuation shell—then manually turning behavioral dials whenever screen prices drift from market intuition. This executive briefing translates institutional valuation architecture into four concrete boardroom decisions without dense mathematical notation. Anchored on audited benchmarks across a $922.9M trading desk and a $759.3B enterprise Agency balance sheet, we show how a native, dual-mode Tier-1 prepayment foundation (operating either in historical empirical mode or calibrated directly to live market-observable analytics with zero manual dial-turning) cuts 20-day hedge tracking error by -62% versus single-point duration hedging (98% variance reduction; +$18.7k/day stress convexity protection at 140 bp/yr realized volatility), unlocks +$3.20M/year in incremental desk profit at zero additional equity, reveals a -61.6% Cornish-Fisher tail penalty inside conventional Gaussian Sharpe ratios (0.229 to 0.088), uncovers a +41.1% physical tail understatement in linear Delta-Gamma HVaR ($31.6M vs. $22.4M; $34.3M stressed), exposes a +700 bp 5.0% eSLR ROE advantage in LLB/PAC-I over generic GNMA II, and provides an independent, transparent challenger for both external prepayment model validation (SR 11-7, SR 26-2, FHFA AB 2017-03, FRTB MAR32) and Product Control Independent Price Verification (IPV).",
+      "highlights": [
+        "Hedge Precision: 98% VR (6.2/32 vs. 16.4/32 Single 10Y · −62% Error)",
+        "Zero-Equity Lift: +$3.20M/yr Reallocating $10M TBA -> Spec Pool & CMO",
+        "Enterprise Euler RAROC: 21.02% (+$1.575B EVA) · −61.6% Tail Sharpe",
+        "Native Dual-Mode Prepayment: Historical vs. Live Market Calibration (0 Dials)"
+      ],
+      "figures": [
+        {
+          "src": "assets/paper5_fig1_hedge_effectiveness_and_gamma.svg",
+          "caption": "Figure 1: Empirical 20-day hedge effectiveness horserace (98% variance reduction) and daily convexity protection vs. carry (+$18.7k/day crisis protection at 140 bp/yr)."
+        },
+        {
+          "src": "assets/paper5_fig2_roac_and_euler_raroc.svg",
+          "caption": "Figure 2: $922.9M 4-sleeve desk ROAC (+$3.20M/yr zero-equity reallocation) and $759.3B Enterprise Euler RAROC vs. RORC (21.02% Firm RAROC; MSR 209.2%; −61.6% tail Sharpe penalty)."
+        },
+        {
+          "src": "assets/paper5_fig3_alm_roe_and_hvar_bridge.svg",
+          "caption": "Figure 3: Bank 5.0% eSLR ROE (13.3% GNMA II vs. 20.3% LLB/PAC-I), +300 bp ΔEVE BCBS 368 breach (−18.2% vs. −15% cap), and the full-revaluation HVaR bridge ($22.4M to $34.3M)."
+        }
+      ],
+      "bibtex": "@unpublished{kayum2027execbriefing,\n  author = {Kayum, Donald A},\n  title  = {Capital Allocation, Hedge Effectiveness, and Risk-Adjusted Returns in Agency MBS: An Executive Framework},\n  year   = {2027},\n  month  = {January},\n  url    = {https://donaldkayum.com/papers/capital-allocation-hedge-effectiveness-raroc.html},\n  note   = {Executive Research Briefing, Independent Quantitative Research, London}\n}",
+      "apa": "Kayum, D. A. (2027, January). Capital allocation, hedge effectiveness, and risk-adjusted returns in Agency MBS: An executive framework [Executive research briefing]. Independent Quantitative Research, London. https://donaldkayum.com/papers/capital-allocation-hedge-effectiveness-raroc.html"
+    },
     {
       "id": "kayum-2026-entropic-mrva-four-bucket-oas",
       "status": "published",
