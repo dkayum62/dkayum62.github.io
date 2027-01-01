@@ -8,7 +8,7 @@
   <link rel="canonical" href="https://donaldkayum.com/platforms.html" />
   <link rel="icon" type="image/png" href="assets/axiomprism_favicon_64.png" />
   <title>Glass-Box Systems &amp; Architecture — Donald A Kayum (axiomPRISM, axiomCHORD, axiomFLUX)</title>
-  <meta name="description" content="Technical architecture and institutional capabilities of axiomPRISM™ 2.0.0 (Agency MBS, REMIC &amp; MSR v2.3), axiomCHORD™ 1.0.0 (USD Term SOFR IRD &amp; Exotics), and axiomFLUX™ 2.0 (Energy Commodities &amp; VaR) by Donald A Kayum, MA(Oxon) ACA." />
+  <meta name="description" content="Technical architecture and institutional capabilities of axiomPRISM™ 2.0.0 (Agency MBS, REMIC &amp; MSR v2.3), axiomCHORD™ 1.0.0 (Multi-Currency IRD &amp; Exotics Architecture, deployed on USD Term SOFR), and axiomFLUX™ 2.0 (Energy Commodities &amp; VaR) by Donald A Kayum, MA(Oxon) ACA." />
   <meta property="og:title" content="Quantitative Infrastructure — axiomPRISM™ 2.0.0, axiomCHORD™ 1.0.0 &amp; axiomFLUX™ 2.0" />
   <meta property="og:description" content="Two-layer QuantLib + float64 Numba valuation, SABR PDE skew, compiled REMIC waterfalls, MSR v2.3 liquidity traps, and 260D full-reval VaR." />
   <meta property="og:type" content="website" />
@@ -68,9 +68,9 @@
           <span class="st-sub">8 Desks &middot; 348k+ Tranches &middot; 4-Ch Hazards &middot; Cash VM Trap</span>
         </button>
         <button type="button" class="suite-tab" role="tab" aria-selected="false" data-platform="chord">
-          <span class="st-kicker">USD Term SOFR IRD &amp; Exotics</span>
+          <span class="st-kicker">Multi-Currency IRD &amp; Exotics</span>
           <span class="st-title">axiomCHORD&#8482; 1.0.0</span>
-          <span class="st-sub">Pure Normal SABR PDE &middot; SABR-BGM3F &middot; MTD Gamma &middot; CCAR</span>
+          <span class="st-sub">All-Currency Architecture (Live USD SOFR) &middot; SABR PDE &middot; BGM3F &middot; CCAR</span>
         </button>
         <button type="button" class="suite-tab" role="tab" aria-selected="false" data-platform="flux">
           <span class="st-kicker">Energy Commodities &amp; Vol Surfaces</span>
@@ -121,11 +121,11 @@
       <!-- PANEL 2: axiomCHORD 1.0.0 -->
       <div class="platform-detail-panel" data-platform="chord" role="tabpanel" id="chord" hidden>
         <div class="section-header" style="margin-bottom:1.1rem;">
-          <h2>axiomCHORD&#8482; 1.0.0 &middot; USD Term SOFR IRD &amp; Exotics</h2>
+          <h2>axiomCHORD&#8482; 1.0.0 &middot; Multi-Currency IRD &amp; Exotics Architecture</h2>
           <a class="btn btn-crimson btn-sm" href="advisory.html?track=axiomCHORD%20IRD%20Platform%20Demo#contact">Request IRD Demo</a>
         </div>
         <p style="margin-top:0;">
-          A standalone two-layer institutional valuation, risk, cross-gamma attribution, and Federal Reserve CCAR stress-testing platform for USD Interest Rate Swaps, Basis Swaps, Caps/Floors, European Swaptions, and Exotic Interest Rate Options.
+          A standalone two-layer institutional valuation, risk, cross-gamma attribution, and stress-testing platform for Interest Rate Swaps, Cross-Currency &amp; Basis Swaps, Caps/Floors, European &amp; Bermudan Swaptions, and Exotic Interest Rate Options&mdash;grounded in forty years of global all-currency IRD modeling (<code>USD</code>, <code>EUR</code>, <code>GBP</code>, <code>JPY</code>, <code>CHF</code> &amp; EM), production-deployed on USD Term SOFR and architected cleanly on currency-agnostic QuantLib + float64 layers for multi-currency RFR expansion (<code>&euro;STR</code>, <code>SONIA</code>, <code>TONAR</code>, <code>SARON</code>).
         </p>
 
         <div class="grid-2" style="margin:1.4rem 0;">
@@ -209,7 +209,7 @@
             <tr>
               <td><strong>Primary Asset Class</strong></td>
               <td>U.S. Agency MBS, Wrappers, ARMs, REMICs &amp; MSRs</td>
-              <td>USD Term SOFR IRD Swaps, Caps, Swaptions &amp; Exotics</td>
+              <td>Multi-Currency IRD Swaps, Caps, Swaptions &amp; Exotics (Live USD SOFR; Extensible All-Currency RFR)</td>
               <td>Crude Oil, Natural Gas, Regional Basis &amp; NGLs</td>
             </tr>
             <tr>
